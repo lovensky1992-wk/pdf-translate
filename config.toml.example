@@ -1,0 +1,35 @@
+# PDF Translate 默认配置
+# 复制到 ~/.openclaw/skills/pdf-translate/config.toml 使用
+# 使用方式: babeldoc -c <此文件路径> --files paper.pdf
+# CLI 参数 > 环境变量 > 此配置文件
+
+# --- 翻译设置 ---
+lang_in = "en"
+lang_out = "zh"
+qps = 2
+# pages = "1-10"                    # 只翻译指定页码
+# max_pages_per_part = 20           # 大文档分片
+
+# --- 输出设置 ---
+# output = "~/Downloads"            # 输出目录
+use_alternating_pages_dual = true    # 双语交替页（一页英文一页中文）
+watermark_output_mode = "no_watermark"
+save_auto_extracted_glossary = true  # 保存术语表 CSV
+
+# --- OpenAI 兼容 API ---
+openai = true
+openai_model = "claude-opus-4-6"
+openai_base_url = "https://idealab.alibaba-inc.com/api/openai/v1"
+# openai_api_key = ""               # 建议用环境变量，不写配置文件
+
+# --- 术语提取（可用不同模型，省钱） ---
+# openai_term_extraction_model = "gemini-2.5-flash"
+# openai_term_extraction_base_url = ""
+# openai_term_extraction_api_key = ""
+
+# --- 高级选项 ---
+# custom_system_prompt = "你是专业的学术论文翻译员..."
+# glossary_files = "terms.csv"      # 自定义术语表
+# no_auto_extract_glossary = false   # 禁用术语自动提取
+# ignore_cache = false               # 忽略翻译缓存
+# translate_table_text = false       # 翻译表格内文字（实验性）

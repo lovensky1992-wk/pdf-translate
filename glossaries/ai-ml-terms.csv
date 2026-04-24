@@ -1,0 +1,2579 @@
+source,target,tgt_lng
+0-1 Loss Function,0-1损失函数,zh
+2D Qsar Models,二维定量构效关系模型,zh
+3D Cartesian,三维笛卡尔（坐标）,zh
+3D Conformation,三维构象,zh
+3D Grids,三维（坐标）网格,zh
+3D Qsar Models,三维定量构效关系模型,zh
+A/B testing,A/B 测试,zh
+Aberration-Corrected,像差矫正,zh
+Absolute Loss Function,绝对损失函数,zh
+Absolute Value Rectification,绝对值整流,zh
+Accept-Reject Sampling Method,接受-拒绝抽样法,zh
+Acceptance Distribution,接受分布,zh
+Access Parameters,访问参数,zh
+Accumulated Error Backpropagation,累积误差反向传播,zh
+Accuracy,准确率,zh
+Acoustic,声学,zh
+Acoustic Modeling,声学建模,zh
+Acquisition Function,采集函数,zh
+Action,动作,zh
+Action Value Function,动作价值函数,zh
+Actionism,行为主义,zh
+Activation,活性值,zh
+Activation Function,激活函数,zh
+Active Learning,主动学习,zh
+Active Machine Learning,主动机器学习,zh
+Actor,演员,zh
+Actor-Critic Algorithm,演员-评论员算法,zh
+Actor-Critic Method,演员-评论员法,zh
+Adaptive Bitrate Algorithm,自适应比特率算法,zh
+Adaptive Boosting,AdaBoost,zh
+Adaptive Fuzzy Neural Network,自适应模糊神经网络,zh
+Adaptive Gradient Algorithm,AdaGrad,zh
+Adaptive Moment Estimation Algorithm,Adam算法,zh
+Adaptive Neuro Fuzzy Inference System,自适应神经模糊推理系统,zh
+Adaptive Resonance Theory,自适应谐振理论,zh
+Adaptive Sampling,自适应采样,zh
+Additive Model,加性模型,zh
+Admet Evaluation,毒性评估,zh
+Adversarial,对抗,zh
+Adversarial Example,对抗样本,zh
+Adversarial Networks,对抗网络,zh
+Adversarial Training,对抗训练,zh
+Affine Layer,仿射层,zh
+Affine Transformation,仿射变换,zh
+Affinity Matrix,亲和矩阵,zh
+Agent,智能体,zh
+Agglomerative,聚合,zh
+Agnostic PAC Learnable,不可知PAC可学习,zh
+Alexnet,AlexNet,zh
+Algorithm,算法,zh
+Almost Everywhere,几乎处处,zh
+Almost Sure,几乎必然,zh
+Almost Sure Convergence,几乎必然收敛,zh
+Alpha-Beta Pruning,α-β修剪法,zh
+Alphago,阿尔法狗,zh
+Alternative Splicing Dataset,选择性剪接数据集,zh
+Ambiguity,分歧,zh
+Analytic Gradient,解析梯度,zh
+Ancestral Sampling,原始采样,zh
+Annealed Importance Sampling,退火重要采样,zh
+Anomaly Detection,异常检测,zh
+Aperiodic,非周期的,zh
+Aperiodic Graph,非周期性图,zh
+Application-Specific Integrated Circuit,专用集成电路,zh
+Approximate Bayesian Computation,近似贝叶斯计算,zh
+Approximate Dynamic Programming,近似动态规划,zh
+Approximate Inference,近似推断,zh
+Approximate Probabilistic Models,近似概率模型,zh
+Approximation,近似,zh
+Approximation Error,近似误差,zh
+Architecture,架构,zh
+Area Under ROC Curve,AUC（ROC曲线下方面积，度量分类模型好坏的标准）,zh
+Area Under ROC Curve (AUC),曲线下面积,zh
+Arithmetic Coding,算术编码,zh
+Artificial General Intelligence,通用人工智能,zh
+Artificial Intelligence,人工智能,zh
+Artificial Neural Network,人工神经网络,zh
+Artificial Neuron,人工神经元,zh
+Artificial Neurons,人工神经元,zh
+Artificial Synapses,人工突触,zh
+Association Analysis,关联分析,zh
+Associative Memory,联想记忆,zh
+Associative Memory Model,联想记忆模型,zh
+Asymptotically Unbiased,渐近无偏,zh
+Asynchronous,异步,zh
+Asynchronous Stochastic Gradient Descent,异步随机梯度下降,zh
+Atrous Convolution,空洞卷积,zh
+Attention,注意力,zh
+Attention Cue,注意力提示,zh
+Attention Distribution,注意力分布,zh
+Attention Mechanism,注意力机制,zh
+Attention Model,注意力模型,zh
+Attention-Based,基于注意力（机制）的,zh
+Attractor,吸引点,zh
+Attribute,属性,zh
+Attribute Conditional Independence Assumption,属性条件独立性假设,zh
+Attribute Space,属性空间,zh
+Attribute Value,属性值,zh
+Augmented Lagrangian,增广拉格朗日法,zh
+Auto-Regressive Network,自回归网络,zh
+Autoencoder,自编码器,zh
+Automatic Differentiation,自动微分,zh
+Automatic Speech Recognition,自动语音识别,zh
+Automatic Summarization,自动摘要,zh
+Automating Synthetic Planning,自动化综合规划,zh
+Automation,自动化,zh
+Autonomous Decision-Making,自主决策,zh
+Autoregressive Generative Model,自回归生成模型,zh
+Autoregressive Model,自回归模型,zh
+Autoregressive Process,自回归过程,zh
+Average Gradient,平均梯度,zh
+Average Pooling Layer,平均汇聚层,zh
+Average-Pooling,平均汇聚,zh
+Averaged Perceptron,平均感知器,zh
+B-Clustering Algorithms,B树聚类算法,zh
+Back Propagation,反向传播,zh
+Back Propagation Algorithm,反向传播算法,zh
+Back Propagation Through Time,随时间反向传播,zh
+Back-Off,回退,zh
+Backpropagation,反向传播,zh
+Backward,后向,zh
+Backward Induction,反向归纳,zh
+Backward Search,反向搜索,zh
+Bag of Words,词袋,zh
+Bag of words/BoW,词袋,zh
+Bagging,袋装,zh
+Balanced Accuracy,平衡精度,zh
+Bandgap Energy,带隙能量,zh
+Bandit,赌博机,zh
+Bandpass Filter,带通滤波器,zh
+Base,基,zh
+Base Classifier,基分类器,zh
+Base Learner,基学习器,zh
+Base Learning Algorithm,基学习算法,zh
+Base Vector,基向量,zh
+Baseline,基准,zh
+Baseline Test,基准测试,zh
+Basin Hopping,盆地跳跃（算法）,zh
+Basin of Attraction,吸引域,zh
+Batch,批量,zh
+Batch Gradient Descent,批量梯度下降法,zh
+Batch Learning,批量学习,zh
+Batch Normalization,批量规范化,zh
+Batch Size,批量大小,zh
+Baum-Welch Algorithm,Baum-Welch算法,zh
+Bayes Classifier,贝叶斯分类器,zh
+Bayes Decision Rule,贝叶斯决策准则,zh
+Bayes Error,贝叶斯误差,zh
+Bayes Model Averaging,贝叶斯模型平均,zh
+Bayes Optimal Classifier,贝叶斯最优分类器,zh
+Bayes Risk,贝叶斯风险,zh
+Bayes' Rule,贝叶斯规则,zh
+Bayes' Theorem,贝叶斯定理,zh
+Bayesian Approach,贝叶斯方法,zh
+Bayesian Decision Theory,贝叶斯决策理论,zh
+Bayesian Estimation,贝叶斯估计,zh
+Bayesian Induction,贝叶斯归纳,zh
+Bayesian Inference,贝叶斯推断,zh
+Bayesian Learning,贝叶斯学习,zh
+Bayesian Linear Regression,贝叶斯线性回归,zh
+Bayesian Mcmc Methods,贝叶斯马尔可夫链蒙特卡洛方法,zh
+Bayesian Methods,贝叶斯方法,zh
+Bayesian Molecular,贝叶斯分子（设计方法）,zh
+Bayesian Network,贝叶斯网,zh
+Bayesian Optimization,贝叶斯优化,zh
+Bayesian Prior,贝叶斯先验,zh
+Bayesian Probability,贝叶斯概率,zh
+Bayesian Program Learning,贝叶斯程序学习,zh
+Bayesian Regularized Neural Network,贝叶斯正则化神经网络,zh
+Bayesian Statistics,贝叶斯统计,zh
+Beam Search,束搜索,zh
+Beam-Scanning,波束扫描,zh
+Belief Network,信念网,zh
+Belief Propagation,信念传播,zh
+Bellman Equation,贝尔曼方程,zh
+Bellman Optimality Equation,贝尔曼最优方程,zh
+Benchmark,基准,zh
+Bernoulli Distribution,伯努利分布,zh
+Bernoulli Output Distribution,伯努利输出分布,zh
+Best Separates,最优分离,zh
+Best-Arm Problem,最优臂问题,zh
+Beta Distribution,贝塔分布,zh
+Between-Class Scatter Matrix,类间散度矩阵,zh
+BFGS,BFGS,zh
+Bi-Directional Long-Short Term Memory,双向长短期记忆,zh
+Bi-Partition,二分法,zh
+Bias,偏差,zh
+Bias In Affine Function,偏置,zh
+Bias In Statistics,偏差,zh
+Bias Shift,偏置偏移,zh
+Bias-Variance Decomposition,偏差 - 方差分解,zh
+Bias-Variance Dilemma,偏差 - 方差困境,zh
+Biased,有偏,zh
+Biased Dataset,有偏数据集,zh
+Biased Importance Sampling,有偏重要采样,zh
+Bidirectional Language Model,双向语言模型,zh
+Bidirectional Recurrent Neural Network,双向循环神经网络,zh
+Bigram,二元语法,zh
+Bilingual Evaluation Understudy,BLEU,zh
+Binary Classification,二分类,zh
+Binary Relation,二元关系,zh
+Binary Sparse Coding,二值稀疏编码,zh
+Binomial Distribution,二项分布,zh
+Binomial Logistic Regression Model,二项对数几率回归,zh
+Binomial Test,二项检验,zh
+Biological Plausibility,生物学合理性,zh
+Bit,比特,zh
+Bit Collisions,字节碰撞,zh
+Black Box,黑盒子,zh
+Black-Box Attack,黑盒攻击,zh
+Block,块,zh
+Block Coordinate Descent,块坐标下降,zh
+Block Gibbs Sampling,块吉布斯采样,zh
+Boilerplate Code,样板代码,zh
+Boltzmann,玻尔兹曼,zh
+Boltzmann Distribution,玻尔兹曼分布,zh
+Boltzmann Factor,玻尔兹曼因子,zh
+Boltzmann Machine,玻尔兹曼机,zh
+Bonding Environments,成键环境,zh
+Bonferroni Correction,邦弗朗尼校正,zh
+Boosting,Boosting（一种模型训练加速方式）,zh
+Boosting Tree,提升树,zh
+Bootstrap Aggregating,Bagging,zh
+Bootstrap Aggregation,引导聚合,zh
+Bootstrap Sampling,自助采样法,zh
+Bootstrapping,自助法,zh
+Bottleneck Layer,瓶颈层,zh
+Bottom-Up,自下而上,zh
+Bounding Boxes,边界框,zh
+Break-Event Point,平衡点,zh
+Bridge Sampling,桥式采样,zh
+Broadcasting,广播,zh
+Broyden's Algorithm,Broyden类算法,zh
+Broyden–Fletcher–Goldfarb–Shanno,BFGS（算法）,zh
+Buchwald−Hartwig Cross-Coupling,Buchwald–Hartwig 偶联（反应）,zh
+Bucketing,分桶,zh
+Burn-In Period,预烧期,zh
+Burning-In,磨合,zh
+C4.5 Algorithm,C4.5 算法,zh
+Calculation Uncertainties,计算不确定性,zh
+Calculus,微积分,zh
+Calculus of Variations,变分法,zh
+Calibration,校准,zh
+Canonical,正则的,zh
+Canonical Correlation Analysis,典型相关分析,zh
+Canonical Ml Methods,经典机器学习方法,zh
+Capacity,容量,zh
+Cartesian Coordinate,笛卡尔坐标,zh
+Cartesian Distance Vector,笛卡尔距离向量,zh
+Cascade,级联,zh
+Cascade-Correlation,级联相关,zh
+CASP,国际蛋白质结构预测竞赛,zh
+Catastrophic Forgetting,灾难性遗忘,zh
+Categorical Attribute,分类属性,zh
+Categorical Data,分类数据,zh
+Categorical Distribution,类别分布,zh
+Categorization Algorithms,分类算法,zh
+Causal Factor,因果因子,zh
+Causal Modeling,因果模型,zh
+Cell,单元,zh
+Centered Difference,中心差分,zh
+Central Limit Theorem,中心极限定理,zh
+Chain Rule,链式法则,zh
+Channel,通道,zh
+Chaos,混沌,zh
+Chebyshev Distance,切比雪夫距离,zh
+ChemDataExtractor,化学数据提取器,zh
+Chi-Squared,卡方（分布）,zh
+Chord,弦,zh
+Chordal Graph,弦图,zh
+City Block Distance,街区距离,zh
+Class,类别,zh
+Class Label,类标记,zh
+Class-Conditional Probability,类条件概率,zh
+Class-Imbalance,类别不平衡,zh
+Classification,分类,zh
+Classification And Regression Tree,分类与回归树,zh
+Classification and regression tree (CART),分类与回归树,zh
+Classification Model,分类模型,zh
+Classifier,分类器,zh
+Clip Gradient,梯度截断,zh
+Clipping The Gradient,截断梯度,zh
+Clique,团,zh
+Clique Potential,团势能,zh
+Clockwork RNN,时钟循环神经网络,zh
+Closed Form Solution,闭式解,zh
+Closed-Form,闭式,zh
+Cluster,簇,zh
+Cluster Analysis,聚类分析,zh
+Cluster Assumption,聚类假设,zh
+Cluster Resolution Feature Selection,聚类分辨率特征选择,zh
+Cluster-Based Splitting,基于聚类的分离方法,zh
+Clustering,聚类,zh
+Clustering Ensemble,聚类集成,zh
+Clustering Methods,聚类方法,zh
+Co-Adapting,共适应,zh
+Co-Occurrence,共现,zh
+Co-Occurrence Frequency,共现词频,zh
+Co-Training,协同训练,zh
+Code,编码,zh
+Code Pipeline,代码流水线,zh
+Codebook Learning,码书学习,zh
+Coding Matrix,编码矩阵,zh
+Coefficient of Determination,决定系数,zh
+Collaborative Filtering,协同过滤,zh
+Collapsed Gibbs Sampling,收缩的吉布斯抽样,zh
+Collinearity,共线性,zh
+COLT,国际学习理论会议,zh
+Column,列,zh
+Column Space,列空间,zh
+Combinatorial Optimization,组合优化,zh
+Combined Gradient,组合梯度（算法）,zh
+Committee-Based Learning,基于委员会的学习,zh
+Common Cause,共因,zh
+Common Parent,同父,zh
+Compact Singular Value Decomposition,紧奇异值分解,zh
+Competitive Learning,竞争型学习,zh
+Complementary Slackness,互补松弛,zh
+Complete Graph,完全图,zh
+Complete Linkage,完全连接,zh
+Complete-Data,完全数据,zh
+Complex Cell,复杂细胞,zh
+Complex Data,复合数据,zh
+Component Learner,组件学习器,zh
+Compositionality,组合性,zh
+Comprehensibility,可解释性,zh
+Compressed sensing,压缩感知,zh
+Computation Cost,计算代价,zh
+Computation Graph,计算图,zh
+Computational Cost,计算成本,zh
+Computational Learning Theory,计算学习理论,zh
+Computational Linguistics,计算语言学,zh
+Computational Optimisation,计算优化,zh
+Computational Science,计算科学,zh
+Computational Toxicology,计算毒理学,zh
+Computer Science,计算机科学,zh
+Computer Simulations,计算机模拟,zh
+Computer Vision,计算机视觉,zh
+Computer-Aided,计算机辅助,zh
+Concatenate,连结,zh
+Concept Class,概念类,zh
+Concept Drift,概念漂移,zh
+Concept Learning System,概念学习系统,zh
+Concept Shift,概念偏移,zh
+Conditional Computation,条件计算,zh
+Conditional Entropy,条件熵,zh
+Conditional Independence,条件独立,zh
+Conditional Language Model,条件语言模型,zh
+Conditional Mutual Information,条件互信息,zh
+Conditional Probability,条件概率,zh
+Conditional Probability Density Function,条件概率密度函数,zh
+Conditional Probability Distribution,条件概率分布,zh
+Conditional Probability Table,条件概率表,zh
+Conditional Random Field,条件随机场,zh
+Conditional Risk,条件风险,zh
+Conditionally Independent,条件独立的,zh
+Conference On Neural Information Processing Systems,国际神经信息处理系统会议,zh
+Confidence,置信度,zh
+Conflict Resolution,冲突消解,zh
+Confusion Matrix,混淆矩阵,zh
+Conjugate,共轭,zh
+Conjugate Directions,共轭方向,zh
+Conjugate Distribution,共轭分布,zh
+Conjugate Gradient,共轭梯度,zh
+Conjugate Prior,共轭先验,zh
+Connection Weight,连接权,zh
+Connectionism,连接主义,zh
+Consistency,一致性,zh
+Consistency Convergence,一致性收敛,zh
+Constrained Optimization,约束优化,zh
+Constraint,约束,zh
+Content-Addressable Memory,基于内容寻址的存储,zh
+Context Variable,上下文变量,zh
+Context Vector,上下文向量,zh
+Context Window,上下文窗口,zh
+Context Word,上下文词,zh
+Context-Specific Independences,特定上下文独立,zh
+Contextual Bandit,上下文赌博机,zh
+Contextualized Representation,基于上下文的表示,zh
+Contingency Table,列联表,zh
+Continous Bag-Of-Words Model,连续词袋模型,zh
+Continuation Method,延拓法,zh
+Continuing Task,持续式任务,zh
+Continuous Attribute,连续属性,zh
+Continuous Learning,持续学习,zh
+Continuous Optimization,连续优化,zh
+Contractive,收缩,zh
+Contractive Autoencoder,收缩自编码器,zh
+Contractive Neural Network,收缩神经网络,zh
+Contrastive Divergence,对比散度,zh
+Controller,控制器,zh
+Converge,收敛,zh
+Convergence,收敛,zh
+Conversational Agent,会话智能体,zh
+Convex Optimization,凸优化,zh
+Convex Quadratic Programming,凸二次规划,zh
+Convex Set,凸集,zh
+Convexity,凸性,zh
+Convolution,卷积,zh
+Convolutional Boltzmann Machine,卷积玻尔兹曼机,zh
+Convolutional Deep Belief Network,卷积深度信念网络,zh
+Convolutional Kernel,卷积核,zh
+Convolutional Network,卷积网络,zh
+Convolutional Neural Network,卷积神经网络,zh
+Coordinate,坐标,zh
+Coordinate Ascent,坐标上升,zh
+Coordinate Descent,坐标下降,zh
+Coparent,共父,zh
+Core-Loss Spectrum,（电子能量损失谱中的）高能区域,zh
+Corpus,语料库,zh
+Correlation,相关系数,zh
+Correlation Coefficient,相关系数,zh
+Cosine,余弦,zh
+Cosine Decay,余弦衰减,zh
+Cosine Similarity,余弦相似度,zh
+Cost,代价,zh
+Cost Curve,代价曲线,zh
+Cost Function,代价函数,zh
+Cost Matrix,代价矩阵,zh
+Cost-Sensitive,代价敏感,zh
+Coulomb Matrix,库仑矩阵,zh
+Coupled-Cluster Predictions,耦合簇预测,zh
+Covariance,协方差,zh
+Covariance Matrix,协方差矩阵,zh
+Covariance RBM,协方差RBM,zh
+Covariate Shift,协变量偏移,zh
+Coverage,覆盖,zh
+Credit Assignment Problem,贡献度分配问题,zh
+Criterion,准则,zh
+Critic,评论员,zh
+Critic Network,评价网络,zh
+Critical Point,临界点,zh
+Critical Temperatures,临界温度,zh
+Cross Correlation,互相关,zh
+Cross Entropy,交叉熵,zh
+Cross Validation,交叉验证,zh
+Cross-Entropy Loss Function,交叉熵损失函数,zh
+Cross-Validated Coefficient of Determination,交叉验证的决定系数,zh
+Cross-Validation,交叉验证,zh
+Crowd-Sourcing,众包,zh
+Crowdsourcing,众包,zh
+Cumulative Distribution Function,累积分布函数,zh
+Cumulative Function,累积函数,zh
+Curriculum Learning,课程学习,zh
+Curse of Dimensionality,维数灾难,zh
+Curvature,曲率,zh
+Curve-Fitting,曲线拟合,zh
+Cut Point,截断点,zh
+Cut-Points,切点,zh
+Cutoff Radial Function,截断径向函数,zh
+Cutting Plane Algorithm,割平面法,zh
+Cybernetics,控制论,zh
+Cyclic Learning Rate,循环学习率,zh
+Damping,衰减,zh
+Damping Factor,阻尼因子,zh
+Data,数据,zh
+Data Augmentation,数据增强,zh
+Data Availability,数据可用性,zh
+Data Cleaning,数据清洗,zh
+Data Collection,数据采集,zh
+Data Considerations,数据注意事项,zh
+Data Curation,数据监管,zh
+Data Disparity,数据差异,zh
+Data Dredging,数据挖掘,zh
+Data Generating Distribution,数据生成分布,zh
+Data Generating Process,数据生成过程,zh
+Data Imputation,数据填补,zh
+Data Instance,数据样本,zh
+Data Labels,数据标签,zh
+Data Leakage,数据泄露,zh
+Data Mining,数据挖掘,zh
+Data Parallelism,数据并行,zh
+Data Point,数据点,zh
+Data Pre-Processing,数据预处理,zh
+Data Preprocessing,数据预处理,zh
+Data Processing,数据处理,zh
+Data Quality,数据质量,zh
+Data Reduction,数据缩减,zh
+Data Representation,数据表示,zh
+Data Selection,数据选择,zh
+Data Set,数据集,zh
+Data Sources,数据源,zh
+Data Splitting,数据拆分,zh
+Data Transformation,数据转换,zh
+Data Wrangling,数据整理,zh
+Data-Driven,数据驱动,zh
+Data-Driven Decision-Making,数据驱动的决策,zh
+Data-Driven Methods,数据驱动的方法,zh
+Data-Driven Spectral Analysis,数据驱动的光谱分析,zh
+Data-Mining,数据挖掘,zh
+Database,数据库,zh
+Dataset Augmentation,数据集增强,zh
+Davidon-Fletcher-Powell,DFP,zh
+DE Algorithm,差分进化算法,zh
+Debugging Strategy,调试策略,zh
+Decision Boundary,决策边界,zh
+Decision Function,决策函数,zh
+Decision Stump,决策树桩,zh
+Decision Surface,决策平面,zh
+Decision Tree,决策树,zh
+Decoder,解码器,zh
+Decoding,解码,zh
+Decompose,分解,zh
+Deconvolution,反卷积,zh
+Deconvolutional Network,反卷积网络,zh
+Deduction,演绎,zh
+Deep Belief Network,深度信念网络,zh
+Deep Boltzmann Machine,深度玻尔兹曼机,zh
+Deep Circuit,深度回路,zh
+Deep Convolutional Generative Adversarial Network,深度卷积生成对抗网络,zh
+Deep Feedforward Network,深度前馈网络,zh
+Deep Generative Model,深度生成模型,zh
+Deep Learning,深度学习,zh
+Deep Model,深度模型,zh
+Deep Network,深度网络,zh
+Deep Neural Network,深度神经网络,zh
+Deep Q-Learning,深度 Q 学习,zh
+Deep Q-Network,深度Q网络,zh
+Deep Reinforcement Learning,深度强化学习,zh
+Deep Sequence Model,深度序列模型,zh
+Deeplift,DeepLift模型,zh
+Default Rule,默认规则,zh
+Definite Integral,定积分,zh
+Degree Of Belief,信任度,zh
+Delta-Bar-Delta,Delta-Bar-Delta,zh
+Dendrogram,树状图,zh
+Denoising,去噪,zh
+Denoising Autoencoder,去噪自编码器,zh
+Denoising Score Matching,去躁分数匹配,zh
+Denominator Layout,分母布局,zh
+Dense,稠密,zh
+Density Estimation,密度估计,zh
+Density Functional Theory,密度泛函理论,zh
+Density-Based Clustering,密度聚类,zh
+Density-Based Spatial Clustering Of Applications With Noise,DBSCAN密度聚类,zh
+Dependency,依赖,zh
+Depth,深度,zh
+Derivative,导数,zh
+Description,描述,zh
+Descriptor,描述符,zh
+Design Matrix,设计矩阵,zh
+Detailed Balance,细致平衡,zh
+Detailed Balance Equation,细致平衡方程,zh
+Detector Stage,探测级,zh
+Determinant,行列式,zh
+Deterministic,确定性,zh
+Deterministic Model,确定性模型,zh
+Deterministic Policy,确定性策略,zh
+Development Set,开发集,zh
+DFT Calculations,DFT计算,zh
+Diagonal Matrix,对角矩阵,zh
+Diameter,直径,zh
+Dice Similarity,戴斯相似度,zh
+Dictionary,字典,zh
+Dictionary Learning,字典学习,zh
+Differentiable Function,可微函数,zh
+Differentiable Neural Computer,可微分神经计算机,zh
+Differential Entropy,微分熵,zh
+Differential Equation,微分方程,zh
+Differential Evolution,差分进化,zh
+Differentiation,微分,zh
+Dilated Convolution,膨胀卷积,zh
+Dimension,维度,zh
+Dimension Reduction,降维,zh
+Dimensionality,维数,zh
+Dimensionality Reduction,降维,zh
+Dimensionality Reduction Algorithm,降维算法,zh
+Dirac Delta Function,Dirac Delta函数,zh
+Dirac Distribution,Dirac分布,zh
+Direct Neural Network Modeling,正向神经网络建模,zh
+Directed,有向,zh
+Directed Acyclic Graph,有向非循环图,zh
+Directed Edge,有向边,zh
+Directed Graph,有向图,zh
+Directed Graphical Model,有向图模型,zh
+Directed Model,有向模型,zh
+Directed Separation,有向分离,zh
+Directional Derivative,方向导数,zh
+Dirichlet Distribution,狄利克雷分布,zh
+Disagreement Measure,不合度量,zh
+Disagreement-Based Methods,基于分歧的方法,zh
+Discount Factor,衰减系数,zh
+Discounted Return,折扣回报,zh
+Discrete Manner,离散方式,zh
+Discrete Optimization,离散优化,zh
+Discrete Quanta,离散量子,zh
+Discretization,离散化,zh
+Discriminant Function,判别函数,zh
+Discriminative Approach,判别方法,zh
+Discriminative Model,判别式模型,zh
+Discriminative RBM,判别RBM,zh
+Discriminator,判别器,zh
+Discriminator Network,判别网络,zh
+Distance,距离,zh
+Distance Measure,距离度量,zh
+Distance Metric Learning,距离度量学习,zh
+Distillation,蒸馏,zh
+Distributed Representation,分布式表示,zh
+Distribution,分布,zh
+Diverge,发散,zh
+Divergence,散度,zh
+Diversity,多样性,zh
+Diversity Measure,多样性度量,zh
+Divide-And-Conquer,分而治之,zh
+Divisive,分裂,zh
+Domain,领域,zh
+Domain Adaptation,领域自适应,zh
+Dominant Eigenvalue,主特征值,zh
+Dominant Eigenvector,主特征向量,zh
+Dominant Strategy,占优策略,zh
+Dot Product,点积,zh
+Double Backprop,双反向传播,zh
+Doubly Block Circulant Matrix,双重分块循环矩阵,zh
+Down Sampling,下采样,zh
+Downstream Task,下游任务,zh
+Dropout,暂退法,zh
+Dropout Boosting,暂退Boosting,zh
+Dropout Mask,暂退掩码,zh
+Dropout Method,暂退法,zh
+Dual Algorithm,对偶算法,zh
+Dual Problem,对偶问题,zh
+Dummy Node,哑结点,zh
+Dying ReLU Problem,死亡ReLU问题,zh
+Dynamic Bayesian Network,动态贝叶斯网络,zh
+Dynamic Computational Graph,动态计算图,zh
+Dynamic Datasets,动态数据集,zh
+Dynamic Filter Networks,动态过滤网络,zh
+Dynamic Fusion,动态融合,zh
+Dynamic Programming,动态规划,zh
+Dynamic Sampling,动态采样,zh
+Dynamic Structure,动态结构,zh
+Dynamical System,动力系统,zh
+Dynamics Simulations,动力学模拟,zh
+Eager Learning,急切学习,zh
+Early Stopping,早停,zh
+Earth-Mover's Distance,推土机距离,zh
+Echo State Network,回声状态网络,zh
+Edge,边,zh
+Edge Device,边缘设备,zh
+Effective Capacity,有效容量,zh
+Eigendecomposition,特征分解,zh
+Eigenfunction,特征函数,zh
+Eigenvalue,特征值,zh
+Eigenvalue Decomposition,特征值分解,zh
+Eigenvector,特征向量,zh
+Elastic Net Regularization,弹性网络正则化,zh
+Elastic Weight Consolidation,弹性权重巩固,zh
+Electronegativity,电负性,zh
+Element-Wise Product,逐元素积,zh
+Elementary Basis Vectors,基本单位向量,zh
+Ellipsoid Method,椭球法,zh
+Elman,埃尔曼,zh
+Embedding,嵌入,zh
+Embedding Lookup Table,嵌入表,zh
+Emotional Analysis,情绪分析,zh
+Empirical Conditional Entropy,经验条件熵,zh
+Empirical Distribution,经验分布,zh
+Empirical Entropy,经验熵,zh
+Empirical Error,经验误差,zh
+Empirical Frequency,经验频率,zh
+Empirical Loss,经验损失,zh
+Empirical Models,经验模型,zh
+Empirical Risk,经验风险,zh
+Empirical Risk Minimization,经验风险最小化,zh
+Encoder,编码器,zh
+Encoder-Decoder,编码器-解码器（模型）,zh
+Encoding,编码,zh
+End-To-End,端到端,zh
+End-To-End Learning,端到端学习,zh
+End-To-End Memory Network,端到端记忆网络,zh
+Energy Derivatives,能源衍生品,zh
+Energy Function,能量函数,zh
+Energy Gap,能量差异,zh
+Energy Potentials,能量潜力,zh
+Energy-Based Model,基于能量的模型,zh
+Ensemble,集成,zh
+Ensemble Learning,集成学习,zh
+Ensemble Methods,集成方法,zh
+Ensemble Pruning,集成修剪,zh
+Entity Normalisation,实体规范化,zh
+Entropy,熵,zh
+Entropy Encoding,熵编码,zh
+Environment,环境,zh
+Episode,回合,zh
+Episodic Task,回合式任务,zh
+Epoch,轮,zh
+Epochs,轮数/周期,zh
+Equal-Width Convolution,等宽卷积,zh
+Equality Constraint,等式约束,zh
+Equilibrium Distribution,均衡分布,zh
+Equivariance,等变,zh
+Equivariant Representations,等变表示,zh
+Error,误差,zh
+Error Backpropagation,误差反向传播,zh
+Error Backpropagation Algorithm,误差反向传播算法,zh
+Error Bar,误差条,zh
+Error Correcting Output Codes,纠错输出编码,zh
+Error Function,误差函数,zh
+Error Metric,误差度量,zh
+Error Rate,错误率,zh
+Error-Ambiguity Decomposition,误差－分歧分解,zh
+Estimation Error,估计误差,zh
+Estimation Of Mathematical Expectation,数学期望估计,zh
+Estimator,估计,zh
+Ethical Considerations,道德考虑,zh
+Euclidean Distance,欧氏距离,zh
+Euclidean Distances,欧几里得距离,zh
+Euclidean Norm,欧几里得范数,zh
+Euclidean Space,欧氏空间,zh
+Euler-Lagrange Equation,欧拉-拉格朗日方程,zh
+Evaluation Criterion,评价准则,zh
+Evidence,证据,zh
+Evidence Lower Bound,证据下界,zh
+Evolution,演化,zh
+Evolutionary Algorithms,进化算法,zh
+Evolutionary Computation,演化计算,zh
+Evolutionary Method,进化方法,zh
+Exact,确切的,zh
+Exact Inference,精确推断,zh
+Example,样例,zh
+Excess Error,额外误差,zh
+Exchangeable,可交换的,zh
+Exchange–Correlation,交换关联（的能量,zh
+Excited-State Potentials,激发态能量,zh
+Expectation,期望,zh
+Expectation Maximization,期望最大化,zh
+Expectation Maximization Algorithm,期望极大算法,zh
+Expectation Step,E步,zh
+Expectation-Maximization (EM),期望最大化,zh
+Expected Error,期望错误,zh
+Expected Loss,期望损失,zh
+Expected Reduction In Distortion,符合预期的失真减少,zh
+Expected Return,期望回报,zh
+Expected Risk,期望风险,zh
+Expected Value,期望值,zh
+Experience,经验,zh
+Experience Replay,经验回放,zh
+Experimental Validation Data,实验验证数据,zh
+Expert Network,专家网络,zh
+Expert System,专家系统,zh
+Expert Systems,专家系统,zh
+Explaining Away,相消解释,zh
+Explaining Away Effect,相消解释作用,zh
+Explanatory Factort,解释因子,zh
+Explicit Density Model,显式密度模型,zh
+Exploding Gradient,梯度爆炸,zh
+Exploding Gradient Problem,梯度爆炸问题,zh
+Exploitation,利用,zh
+Exploration,探索,zh
+Exploration-Exploitation Dilemma,探索-利用窘境,zh
+Exponential Decay,指数衰减,zh
+Exponential Distribution,指数分布,zh
+Exponential Linear Unit,指数线性单元,zh
+Exponential Loss,指数损失,zh
+Exponential Loss Function,指数损失函数,zh
+Exponentially Weighted Moving Average,指数加权移动平均,zh
+Exposure Bias,曝光偏差,zh
+Extended-Connectivity Circular Fingerprint,扩展连接环形指纹,zh
+External Memory,外部记忆,zh
+Extraction Techniques,提取技术,zh
+Extreme Learning Machine,超限学习机,zh
+F Measure,F值,zh
+F-Score,F分数,zh
+Faber-Christensen-Huang-Lilienfeld,Faber-Christensen-Huang-Lilienfeld,zh
+Facial Recognition,面部识别,zh
+Factor,因子,zh
+Factor Analysis,因子分析,zh
+Factor Graph,因子图,zh
+Factor Loading,因子负荷量,zh
+Factorization,因子分解,zh
+Factorized,分解的,zh
+Factors of Variation,变差因素,zh
+FAIR Data Principles,FAIR数据原则,zh
+False Negative,假负例,zh
+False Negative Rate (FNR),假负例率,zh
+False Negatives,假阴性,zh
+False Positive,假正例,zh
+False Positive Rate,假正例率,zh
+False Positive Rate (FPR),假正例率,zh
+False Positives,假阳性,zh
+Fast Dropout,快速暂退法,zh
+Fast Persistent Contrastive Divergence,快速持续性对比散度,zh
+Fault-Tolerant Asynchronous Training,容错异步训练,zh
+Fchl Representation,Fchl 表示,zh
+Feasible,可行,zh
+Feature,特征,zh
+Feature Binarization,特征二值化,zh
+Feature Engineering,特征工程,zh
+Feature Extraction,特征抽取,zh
+Feature Extractor,特征提取器,zh
+Feature Function,特征函数,zh
+Feature Map,特征图,zh
+Feature Scaling Transform,特征尺度变换,zh
+Feature Selection,特征选择,zh
+Feature Space,特征空间,zh
+Feature Transform,特征变换,zh
+Feature Vector,特征向量,zh
+Feature Vectors,特征向量,zh
+Featured Learning,特征学习,zh
+Features,特征,zh
+Feed Back,反馈,zh
+Feed-Forward Neural Networks,前馈神经网络,zh
+Feedback,反馈,zh
+Feedback Structure,反馈结构,zh
+Feedforward,前馈,zh
+Feedforward Classifier,前馈分类器,zh
+Feedforward Network,前馈网络,zh
+Feedforward Neural Network,前馈神经网络,zh
+Few-Shot Learning,少试学习,zh
+Fidelity,逼真度,zh
+Field Programmable Gated Array,现场可编程门阵列,zh
+Filter,滤波器,zh
+Filter Method,过滤式方法,zh
+Final Evaluation,最终评估,zh
+"Findable, Accessible, Interoperable, Reusable",可查找、可访问、可互操作、可重用,zh
+Fine-Tuning,微调,zh
+Finite Difference,有限差分,zh
+First Layer,第一层,zh
+First-Order Method,一阶方法,zh
+First-Order Rule,一阶规则,zh
+First-Principles,第一性原理,zh
+Fisher Information Matrix,Fisher信息矩阵,zh
+Fixed Point Equation,不动点方程,zh
+Fixed-Point Arithmetic,不动点运算,zh
+Flat Minima,平坦最小值,zh
+Flip,翻转,zh
+Flipping Output,翻转法,zh
+Float-Point Arithmetic,浮点运算,zh
+Flow Rate,流速,zh
+Fluctuation,振荡,zh
+Focus Attention,聚焦式注意力,zh
+Folk Theorem,无名氏定理,zh
+Forget Gate,遗忘门,zh
+Forward,前向,zh
+Forward Cross-Validation,前向交叉验证,zh
+Forward KL Divergence,前向KL散度,zh
+Forward Mode Accumulation,前向模式累加,zh
+Forward Prediction,前向预测,zh
+Forward Propagation,前向传播,zh
+Forward Reaction Prediction,前向反应预测,zh
+Forward Search,前向搜索,zh
+Forward Stagewise Algorithm,前向分步算法,zh
+Forward-Backward Algorithm,前向-后向算法,zh
+Fourier Transform,傅立叶变换,zh
+Fovea,中央凹,zh
+Fractionally Strided Convolution,微步卷积,zh
+Free Energy,自由能,zh
+Frequentist,频率主义学派,zh
+Frequentist Probability,频率派概率,zh
+Frequentist Statistics,频率派统计,zh
+Frobenius Norm,Frobenius 范数,zh
+Full,全,zh
+Full Conditional Distribution,满条件分布,zh
+Full Conditional Probability,全条件概率,zh
+Full Padding,全填充,zh
+Full Singular Value Decomposition,完全奇异值分解,zh
+Full-Rank Matrix,满秩矩阵,zh
+Fully Connected Layer,全连接层,zh
+Fully Connected Neural Network,全连接神经网络,zh
+Fully Convolutional Network,全卷积网络,zh
+Function,函数,zh
+Functional,泛函,zh
+Functional Derivative,泛函导数,zh
+Functional Margin,函数间隔,zh
+Functional Neuron,功能神经元,zh
+Fundamentals,基础知识,zh
+Fuzzy Logic,模糊逻辑,zh
+Fuzzy Neural Networks,模糊神经网络,zh
+Ga-Based Approaches,基于遗传算法的方法,zh
+Gabor Function,Gabor函数,zh
+Gain Ratio,増益率,zh
+Game Payoff,博弈效用,zh
+Game Theory,博弈论,zh
+Gamma Distribution,Gamma分布,zh
+"Garbage In, Garbage Out",无用数据入、无用数据出,zh
+Gas-Phase Networks,气相网络,zh
+Gate,门,zh
+Gate Controlled RNN,门控循环神经网络,zh
+Gated,门控,zh
+Gated Control,门控,zh
+Gated Recurrent Net,门控循环网络,zh
+Gated Recurrent Unit,门控循环单元,zh
+Gated RNN,门控RNN,zh
+Gater,选通器,zh
+Gating Mechanism,门控机制,zh
+Gaussian Distribution,高斯分布,zh
+Gaussian Error Linear Unit,高斯误差线性单元,zh
+Gaussian Kernel,高斯核,zh
+Gaussian Kernel Function,高斯核函数,zh
+Gaussian Kernels,高斯核,zh
+Gaussian Mixture Model,高斯混合模型,zh
+Gaussian Mixtures,高斯混合（模型）,zh
+Gaussian Output Distribution,高斯输出分布,zh
+Gaussian Process,高斯过程,zh
+Gaussian Process Regression,高斯过程回归,zh
+Gaussian RBM,高斯RBM,zh
+Gaussian-Bernoulli RBM,高斯-伯努利RBM,zh
+Gaussian-Type Structure Descriptors,高斯型结构描述符,zh
+General Intelligence,通用智能,zh
+General Problem Solving,通用问题求解,zh
+General Purpose GPU,通用GPU,zh
+Generalization,泛化能力,zh
+Generalization Ability,泛化能力,zh
+Generalization Error,泛化误差,zh
+Generalization Error Bound,泛化误差上界,zh
+Generalize,泛化,zh
+Generalized Bregman Divergence,一般化 Bregman 散度,zh
+Generalized Expectation Maximization,广义期望极大,zh
+Generalized Function,广义函数,zh
+Generalized Gradient Approximation,广义梯度近似,zh
+Generalized Lagrange Function,广义拉格朗日函数,zh
+Generalized Lagrangian,广义拉格朗日,zh
+Generalized Linear Model,广义线性模型,zh
+Generalized Pseudolikelihood,广义伪似然,zh
+Generalized Pseudolikelihood Estimator,广义伪似然估计,zh
+Generalized Rayleigh Quotient,广义瑞利商,zh
+Generalized Score Matching,广义得分匹配,zh
+Generative Adversarial Framework,生成式对抗框架,zh
+Generative Adversarial Network,生成对抗网络,zh
+Generative Adversarial Networks,生成对抗网络,zh
+Generative Adversarial Networks (GANs),生成对抗网络,zh
+Generative Approach,生成方法,zh
+Generative Model,生成式模型,zh
+Generative Modeling,生成式建模,zh
+Generative models,生成式模型,zh
+Generative Moment Matching Network,生成矩匹配网络,zh
+Generative Pre-Training,生成式预训练,zh
+Generative Stochastic Network,生成随机网络,zh
+Generative Weight,生成权重,zh
+Generator,生成器,zh
+Generator Network,生成器网络,zh
+Genetic Algorithm,遗传算法,zh
+Geometric Margin,几何间隔,zh
+Giant Magnetoresistance,巨磁阻,zh
+Gibbs Distribution,吉布斯分布,zh
+Gibbs Sampling,吉布斯采样,zh
+Gibbs Steps,吉布斯步数,zh
+Gini Index,基尼指数,zh
+Global Contrast Normalization,全局对比度规范化,zh
+Global Markov Property,全局马尔可夫性,zh
+Global Minima,全局极小值,zh
+Global Minimizer,全局极小解,zh
+Global Minimum,全局最小,zh
+Global Optimization,全局优化,zh
+Gradient,梯度,zh
+Gradient Ascent,梯度上升,zh
+Gradient Ascent Method,梯度上升法,zh
+Gradient Boosting,梯度提升,zh
+Gradient Boosting Decision Tree,梯度提升决策树,zh
+Gradient Boosting Tree,梯度提升树,zh
+Gradient Clipping,梯度截断,zh
+Gradient Descent,梯度下降,zh
+Gradient Descent In One-Dimensional Space,一维梯度下降,zh
+Gradient Descent Method,梯度下降法,zh
+Gradient Energy Distribution,梯度能量分布,zh
+Gradient Estimation,梯度估计,zh
+Gradient Exploding Problem,梯度爆炸问题,zh
+Gradient Field,梯度场,zh
+Gradient-Based,基于梯度的,zh
+Gradual Warmup,逐渐预热,zh
+Grain-Surface Networks,粒面网络,zh
+Gram Matrix,Gram 矩阵,zh
+Graph,图,zh
+Graph Analytics,图分析,zh
+Graph Attention Network,图注意力网络,zh
+Graph Convolutional,图卷积,zh
+Graph Convolutional Network,图卷积神经网络,zh
+Graph Models,图模型,zh
+Graph Neural Network,图神经网络,zh
+Graph Neural Networks,图神经网络,zh
+Graph Theory,图论,zh
+Graph-Based,基于图形,zh
+Graph-Based Models,基于图的模型,zh
+Graph-Based Neural Networks,基于图的神经网络,zh
+Graph-Based Representation,基于图的表示,zh
+Graph-Convolutional Neural Network,图卷积神经网络,zh
+Graphical Model,图模型,zh
+Graphics Processing Unit,图形处理器,zh
+Graphics Processing Units,图形处理器,zh
+Gravimetric Polymerization Degree,比重聚合度,zh
+Greedy,贪心,zh
+Greedy Algorithm,贪心算法,zh
+Greedy Layer-Wise Pretraining,贪心逐层预训练,zh
+Greedy Layer-Wise Training,贪心逐层训练,zh
+Greedy Layer-Wise Unsupervised Pretraining,贪心逐层无监督预训练,zh
+Greedy Search,贪心搜索,zh
+Greedy Supervised Pretraining,贪心监督预训练,zh
+Greedy Unsupervised Pretraining,贪心无监督预训练,zh
+Grid Search,网格搜索,zh
+Grid World,网格世界,zh
+Ground Truth,真实值,zh
+Ground-truth,真相,zh
+Growth Function,增长函数,zh
+Hadamard Product,Hadamard积,zh
+Hamiltonian Matrix,哈密顿矩阵,zh
+Hamiltonian Operator,哈密顿算符,zh
+Hamming Distance,汉明距离,zh
+Hard Attention,硬性注意力,zh
+Hard Clustering,硬聚类,zh
+Hard Margin,硬间隔,zh
+Hard Margin Maximization,硬间隔最大化,zh
+Hard Mixture Of Experts,硬专家混合体,zh
+Hard Tanh,硬双曲正切函数,zh
+Hard Target,硬目标,zh
+Hard Voting,硬投票,zh
+Harmonic Mean,调和平均,zh
+Harmonium,簧风琴,zh
+Harmony,Harmony,zh
+Harris Chain,哈里斯链,zh
+Hausdorff Distance,豪斯多夫距离,zh
+Hebbian Rule,赫布法则,zh
+Hebbian Theory,赫布理论,zh
+Helmholtz Machine,Helmholtz机,zh
+Hesse Matrix,海赛矩阵,zh
+Hessian,Hessian,zh
+Hessian Matrix,黑塞矩阵,zh
+Heterogeneous Data,异构数据,zh
+Heterogeneous Information Network,异质信息网络,zh
+Heterogenous,异质,zh
+Heteroscedastic,异方差,zh
+Hidden Dynamic Model,隐动态模型,zh
+Hidden Layer,隐藏层,zh
+Hidden Layers,隐藏层,zh
+Hidden Markov Model,隐马尔可夫模型,zh
+Hidden State,隐状态,zh
+Hidden Unit,隐藏单元,zh
+Hidden Variable,隐变量,zh
+Hierarchical Clustering,层次聚类,zh
+Hierarchical Reinforcement Learning,分层强化学习,zh
+Hierarchical Softmax,层序Softmax,zh
+High Data Throughput,高数据吞吐量,zh
+High Throughput,高通量,zh
+High Throughput Screening,高通量筛选,zh
+High Variance Models,高方差模型,zh
+High-Dimensional Data,高维数据,zh
+High-Dimensional NN,高维神经网络,zh
+High-Dimensional Objects,高维对象,zh
+High-Throughput,高通量,zh
+Higher-Dimensional Space,高维空间,zh
+Higher-Dimensional Spectral Space,高维光谱空间,zh
+Hilbert Space,希尔伯特空间,zh
+Hill Climbing,爬山,zh
+Hinge Loss Function,合页损失函数,zh
+Histogram Method,直方图方法,zh
+Hold-Out,留出法,zh
+Homogeneous,同质,zh
+Homogenization,同质化,zh
+Homomorphic Encryption,同态加密,zh
+Hopfield Network,Hopfield网络,zh
+Huffman Coding,霍夫曼编码,zh
+Human Face Recognition,人脸识别,zh
+Human-Encoded,人工编码的,zh
+Hybrid Computing,混合计算,zh
+Hybrid Model,混合模型,zh
+Hybrid Technique,混合技术,zh
+Hybrid-Neural Model,混合神经模型,zh
+Hyperbolic Tangent Function,双曲正切函数,zh
+Hyperparameter,超参数,zh
+Hyperparameter Opimization,超参数优化,zh
+Hyperparameter Optimization,超参数优化,zh
+Hyperparameters,超参数,zh
+Hyperplane,超平面,zh
+Hyperplanes Separate,超平面分离,zh
+Hypothesis,假设,zh
+Hypothesis Space,假设空间,zh
+Hypothesis Test,假设检验,zh
+I.I.D. Assumption,独立同分布假设,zh
+Id3 Algorithm,Id3 算法,zh
+Identically Distributed,同分布的,zh
+Identifiable,可辨认的,zh
+Identity Function,恒等函数,zh
+Identity Mapping,恒等映射,zh
+Identity Matrix,单位矩阵,zh
+Ill Conditioning,病态,zh
+Ill-Formed Problem,病态问题,zh
+Image,图像,zh
+Image And Speech Recognition,图像和语音识别,zh
+Image Classification,图像分类,zh
+Image Classifier,图像分类器,zh
+Image Recognition,图像识别,zh
+Image Restoration,图像还原,zh
+Imitation Learning,模仿学习,zh
+Immorality,不道德,zh
+Imperfect Information,不完美信息,zh
+Implicit Density Model,隐式密度模型,zh
+Import,导入,zh
+Importance Sampling,重要性采样,zh
+Improved Iterative Scaling,改进的迭代尺度法,zh
+Incomplete-Data,不完全数据,zh
+Incremental Learning,增量学习,zh
+Indefinite Integral,不定积分,zh
+Independence,独立,zh
+Independent,相互独立的,zh
+Independent and Identically Distributed,独立同分布,zh
+Independent Component Analysis,独立成分分析,zh
+Independent Subspace Analysis,独立子空间分析,zh
+Index of Matrix,索引,zh
+Indicator Function,指示函数,zh
+Individual Learner,个体学习器,zh
+Induction,归纳,zh
+Inductive Bias,归纳偏好,zh
+Inductive Learning,归纳学习,zh
+Inductive Logic Programming,归纳逻辑程序设计,zh
+Inductive Transfer Learning,归纳迁移学习,zh
+Inequality Constraint,不等式约束,zh
+Inference,推断,zh
+Infinite,无限,zh
+Infinitely Exchangeable,无限可交换,zh
+Information Divergence,信息散度,zh
+Information Entropy,信息熵,zh
+Information Gain,信息增益,zh
+Information Gain Ratio,信息增益比,zh
+Information Retrieval,信息检索,zh
+Information Theory,信息论,zh
+Informative Priors,信息先验,zh
+Inner Product,内积,zh
+Input,输入,zh
+Input Distribution,输入分布,zh
+Input Gate,输入门,zh
+Input Layer,输入层,zh
+Input Space,输入空间,zh
+Input-Output Pairs,输入输出对,zh
+Insensitive Loss,不敏感损失,zh
+Instance,示例,zh
+Instance Segmentation,实例分割,zh
+Instance-Based,基于实例的,zh
+Integer Linear Programming,整数线性规划,zh
+Integer Programming,整数规划,zh
+Integration,积分,zh
+Intelligent Machine,智能机器,zh
+Inter-Cluster Similarity,簇间相似度,zh
+Intermediate Neurons,中间神经元,zh
+Internal Covariate Shift,内部协变量偏移,zh
+Internal Node,内部结点,zh
+International Conference For Machine Learning,国际机器学习大会,zh
+Internet Of Things,物联网,zh
+Interpolation Coordinate,插值坐标,zh
+Interpretability,可解释性,zh
+Intervention Query,干预查询,zh
+Intra-Attention,内部注意力,zh
+Intra-Cluster Similarity,簇内相似度,zh
+Intrinsic Value,固有值,zh
+Invariance,不变性,zh
+Invariant,不变,zh
+Inverse Matrix,逆矩阵,zh
+Inverse Neural Modeling,逆神经建模,zh
+Inverse Neural Network Modeling,逆神经网络建模,zh
+Inverse Reinforcement Learning,逆强化学习,zh
+Inverse Resolution,逆归结,zh
+Inverse Time Decay,逆时衰减,zh
+Invert,求逆,zh
+Irreducible,不可约的,zh
+Irrelevant Feature,无关特征,zh
+Isomap,等度量映射,zh
+Isometric Mapping,等度量映射,zh
+Isotonic Regression,等分回归,zh
+Isotropic,各向同性,zh
+Isotropic Gaussian Distribution,各向同性高斯分布,zh
+Iteration,迭代,zh
+Iterative Dichotomiser,迭代二分器,zh
+Iterative Learning,迭代学习,zh
+Jacobian,雅克比,zh
+Jacobian Matrix,雅可比矩阵,zh
+Jensen Inequality,Jensen不等式,zh
+Jensen-Shannon Divergence,JS散度,zh
+Joint Distribution,联合分布,zh
+Joint Probability Density Function,联合概率密度函数,zh
+Joint Probability Distribution,联合概率分布,zh
+Jordan-Elman Neural Networks,Jordan-Elman 神经网络,zh
+Junction Tree Algorithm,联合树算法,zh
+K Clusters,K聚类,zh
+K Nearest Points,K 最近点,zh
+K-1 Folds,K-1 折,zh
+K-armed bandit,K-摇臂赌博机,zh
+K-Armed Bandit Problem,k-摇臂老虎机,zh
+K-Edge (O-K Edge),K-边缘（O-K 边缘）,zh
+K-Fold Cross Validation,k 折交叉验证,zh
+K-Means,K-均值,zh
+K-Means Clustering,k-均值聚类,zh
+K-Nearest Neighbor Classifier,k-近邻分类器,zh
+K-Nearest Neighbor Method,k-近邻,zh
+K-Nearest Neighbors Algorithm (KNN),K近邻学习算法,zh
+Karush-Kuhn-Tucker Condition,KKT条件,zh
+Karush–Kuhn–Tucker,Karush–Kuhn–Tucker,zh
+Kd Tree,Kd 树,zh
+Kendall’S Tau,肯德尔等级相关系数,zh
+Kernel Density Estimation,核密度估计,zh
+Kernel Function,核函数,zh
+Kernel Machine,核机器,zh
+Kernel Matrix,核矩阵,zh
+Kernel Method,核方法,zh
+Kernel Regression,核回归,zh
+Kernel Ridge Regression,核岭回归,zh
+Kernel Trick,核技巧,zh
+Kernelized,核化,zh
+Kernelized Linear Discriminant Analysis,核线性判别分析,zh
+Kernelized PCA,核主成分分析,zh
+Kernels,内核,zh
+Key-Value Store,键-值数据库,zh
+Kinetic Curve,动力学曲线,zh
+KL Divergence,KL散度,zh
+KNN Model,K 近邻模型,zh
+Knowledge,知识,zh
+Knowledge Base,知识库,zh
+Knowledge Distillation,知识蒸馏,zh
+Knowledge Engineering,知识工程,zh
+Knowledge Extraction,知识提取,zh
+Knowledge Gradient,知识梯度,zh
+Knowledge Graph,知识图谱,zh
+Knowledge Representation,知识表征,zh
+Kronecker Product,Kronecker积,zh
+Krylov Method,Krylov方法,zh
+L-BFGS,L-BFGS,zh
+L1 And L2 Regularization,L1与L2正则化,zh
+Label,标签,zh
+Label Propagation,标记传播,zh
+Label Smoothing,标签平滑,zh
+Label Space,标记空间,zh
+Labeled,标注,zh
+Laboratory Level,实验室级别,zh
+Lagrange Dual Problem,拉格朗日对偶问题,zh
+Lagrange Duality,拉格朗日对偶性,zh
+Lagrange Function,拉格朗日函数,zh
+Lagrange Multiplier,拉格朗日乘子,zh
+Language Model,语言模型,zh
+Language Modeling,语言模型化,zh
+Language Processing,语言处理,zh
+Laplace Distribution,Laplace分布,zh
+Laplace Smoothing,拉普拉斯平滑,zh
+Laplacian Correction,拉普拉斯修正,zh
+Laplacian Prior,拉普拉斯先验,zh
+Large Learning Step,大学习步骤,zh
+Large-Scale Data Storage,大规模数据存储,zh
+Las Vegas Method,拉斯维加斯方法,zh
+Lasers,激光器,zh
+Lasso Regression,拉索回归,zh
+Latent,潜在,zh
+Latent Dirichlet Allocation,潜在狄利克雷分配,zh
+Latent Layer,潜层,zh
+Latent Semantic Analysis,潜在语义分析,zh
+Latent Semantic Indexing,潜在语义索引,zh
+Latent Variable,潜变量,zh
+Law of Large Numbers,大数定律,zh
+Layer,层,zh
+Layer Normalization,层规范化,zh
+Layer-Wise,逐层的,zh
+Layer-Wise Adaptive Rate Scaling,逐层适应率缩放,zh
+Layer-Wise Normalization,逐层规范化,zh
+Layer-Wise Pretraining,逐层预训练,zh
+Layer-Wise Training,逐层训练,zh
+Lazy Learning,懒惰学习,zh
+LBP,局部二值模式,zh
+Leaf Node,叶结点,zh
+Leaky Lelu Function,泄漏线性整流函数,zh
+Leaky Relu,泄漏修正线性单元,zh
+Leaky Unit,渗漏单元,zh
+Learned,学成,zh
+Learned Approximate Inference,学习近似推断,zh
+Learner,学习器,zh
+Learning,学习,zh
+Learning Algorithm,学习算法,zh
+Learning By Analogy,类比学习,zh
+Learning Rate,学习率,zh
+Learning Rate Annealing,学习率退火,zh
+Learning Rate Decay,学习率衰减,zh
+Learning Rate Warmup,学习率预热,zh
+Learning To Learn,学习的学习,zh
+Learning Vector Quantization,学习向量量化,zh
+Least Absolute Shrinkage And Selection Operator,Lasso回归,zh
+Least General Generalization,最小一般泛化,zh
+Least Mean Squares,最小均方,zh
+Least Square Method,最小二乘法,zh
+Least Square Support Vector Machine,最小二乘支持向量机,zh
+Least squares,最小二乘法,zh
+Least Squares Regression Tree,最小二乘回归树,zh
+Leave n out,留出法,zh
+Leave one out,留一法,zh
+Leave-One-Out,留一法,zh
+Leave-One-Out Cross Validation,留一交叉验证,zh
+Lebesgue-Integrable,勒贝格可积,zh
+Left Eigenvector,左特征向量,zh
+Left Singular Vector,左奇异向量,zh
+Leibniz's Rule,莱布尼兹法则,zh
+Lifelong Learning,终身学习,zh
+Ligand-Field,配位场,zh
+Likelihood,似然,zh
+Line Search,线搜索,zh
+Linear,线性的,zh
+Linear Algebra,线性代数,zh
+Linear Auto-Regressive Network,线性自回归网络,zh
+Linear Chain,线性链,zh
+Linear Chain Conditional Random Field,线性链条件随机场,zh
+Linear Classification Model,线性分类模型,zh
+Linear Classifier,线性分类器,zh
+Linear Combination,线性组合,zh
+Linear Dependence,线性相关,zh
+Linear Dimension Reduction Methods,线性降维方法,zh
+Linear Discriminant Analysis,线性判别分析,zh
+Linear Discriminant Analysis (LDA),线性判别分析,zh
+Linear Factor Model,线性因子模型,zh
+Linear Mapping,线性映射,zh
+Linear Model,线性模型,zh
+Linear Programming,线性规划,zh
+Linear Regression,线性回归,zh
+Linear Scaling Rule,线性缩放规则,zh
+Linear Scan,线性扫描,zh
+Linear Space,线性空间,zh
+Linear Support Vector Machine,线性支持向量机,zh
+Linear Support Vector Machine In Linearly Separable Case,线性可分支持向量机,zh
+Linear Threshold Units,线性阈值单元,zh
+Linear Transformation,线性变换,zh
+Linear Vibronic Coupling Model,线性振子耦合模型,zh
+Linearly Independent,线性无关,zh
+Linearly Separable,线性可分,zh
+Linearly Separable Data Set,线性可分数据集,zh
+Link Analysis,链接分析,zh
+Link Function,联系函数,zh
+Link Prediction,链接预测,zh
+Link Table,连接表,zh
+Linkage,连接,zh
+Linked Importance Sampling,链接重要采样,zh
+Lipschitz,Lipschitz,zh
+Lipschitz Constant,Lipschitz常数,zh
+Lipschitz Continuous,Lipschitz连续,zh
+Liquid State Machine,流体状态机,zh
+Local Conditional Probability Distribution,局部条件概率分布,zh
+Local Constancy Prior,局部不变性先验,zh
+Local Contrast Normalization,局部对比度规范化,zh
+Local Curvature,局部曲率,zh
+Local Descent,局部下降,zh
+Local Invariances,局部不变性,zh
+Local Kernel,局部核,zh
+Local Markov Property,局部马尔可夫性,zh
+Local Maxima,局部极大值,zh
+Local Maximum,局部极大点,zh
+Local Minima,局部极小,zh
+Local Minimizer,局部最小解,zh
+Local Minimum,局部极小,zh
+Local Recurrent,本地卷积,zh
+Local Representation,局部式表示,zh
+Local Response Normalization,局部响应规范化,zh
+Locally Linear Embedding,局部线性嵌入,zh
+Log Likelihood,对数似然函数,zh
+Log Linear Model,对数线性模型,zh
+Log-Likelihood,对数似然,zh
+Log-Likelihood Loss Function,对数似然损失函数,zh
+Log-Linear Regression,对数线性回归,zh
+Logarithmic Loss Function,对数损失函数,zh
+Logarithmic Scale,对数尺度,zh
+Logic And Heuristics Applied To Synthetic Analysis,LHASA 程序,zh
+Logistic Distribution,对数几率分布,zh
+Logistic Function,对数几率函数,zh
+Logistic Loss,对率损失,zh
+Logistic Regression,对数几率回归,zh
+Logistic Sigmoid,对数几率Sigmoid,zh
+Logit,对数几率,zh
+Long Short Term Memory,长短期记忆,zh
+Long Short-Term Memory Network,长短期记忆网络,zh
+Long-Range Prediction,长期预测,zh
+Long-Range Prediction Models,长期预测模型,zh
+Long-Short Term Memory (LSTM),长短期记忆,zh
+Long-Term Dependencies Problem,长程依赖问题,zh
+Long-Term Dependency,长期依赖,zh
+Long-Term Memory,长期记忆,zh
+Long-Term Planning,长期规划,zh
+Long-Term Reward,长期回报,zh
+Loop,环,zh
+Loopy Belief Propagation,环状信念传播,zh
+Loss,损失,zh
+Loss Function,损失函数,zh
+Low Rank Matrix Approximation,低秩矩阵近似,zh
+Lp Distance,Lp距离,zh
+Machine Learning,机器学习,zh
+Machine Learning Model,机器学习模型,zh
+Machine Translation,机器翻译,zh
+Machine-Readable Data,机器可读的数据,zh
+Macro Average,宏平均,zh
+Macro-F1,宏F1,zh
+Macro-P,宏查准率,zh
+Macron-R,宏查全率,zh
+Mae,平均绝对误差,zh
+Mahalanobis Distance,马哈拉诺比斯距离,zh
+Mahalanobis Distances,马氏距离,zh
+Main Diagonal,主对角线,zh
+Majority Voting,绝对多数投票,zh
+Majority Voting Rule,多数表决规则,zh
+Manhattan Distance,曼哈顿距离,zh
+Manifold,流形,zh
+Manifold Assumption,流形假设,zh
+Manifold Learning,流形学习,zh
+Manifold Tangent Classifier,流形正切分类器,zh
+Margin,间隔,zh
+Margin Theory,间隔理论,zh
+Marginal Distribution,边缘分布,zh
+Marginal Independence,边缘独立性,zh
+Marginal Likelihood,边缘似然函数,zh
+Marginal Probability Distribution,边缘概率分布,zh
+Marginalization,边缘化,zh
+Markov Blanket,马尔可夫毯,zh
+Markov Chain,马尔可夫链,zh
+Markov Chain Monte Carlo,马尔可夫链蒙特卡罗,zh
+Markov Decision Process,马尔可夫决策过程,zh
+Markov Network,马尔可夫网络,zh
+Markov Process,马尔可夫过程,zh
+Markov Property,马尔可夫性质,zh
+Markov Random Field,马尔可夫随机场,zh
+Mask,掩码,zh
+Mask Language Modeling,掩码语言模型化,zh
+Masked Self-Attention,掩蔽自注意力,zh
+Mathematical Optimization,数学优化,zh
+Matrices,矩阵,zh
+Matrix,矩阵,zh
+Matrix Calculus,矩阵微积分,zh
+Matrix Completion,矩阵补全,zh
+Matrix Decomposition,矩阵分解,zh
+Matrix Inversion,逆矩阵,zh
+Matrix Product,矩阵乘积,zh
+Matthews Correlation Coefficient,马修斯相关系数,zh
+Max Norm,最大范数,zh
+Max Pooling,最大汇聚,zh
+Maxima,极大值,zh
+Maximal Clique,最大团,zh
+Maximization,极大,zh
+Maximization Step,M步,zh
+Maximization-Maximization Algorithm,极大-极大算法,zh
+Maximum A Posteriori,最大后验,zh
+Maximum A Posteriori Estimation,最大后验估计,zh
+Maximum Entropy Model,最大熵模型,zh
+Maximum Likelihood,极大似然,zh
+Maximum Likelihood Estimation,极大似然估计,zh
+Maximum Likelihood Method,极大似然法,zh
+Maximum Likelihood Methods,最大似然法,zh
+Maximum Likelihood Procedures,最大似然估计法,zh
+Maximum Margin,最大间隔,zh
+Maximum Mean Discrepancy,最大平均偏差,zh
+Maximum Posterior Probability Estimation,最大后验概率估计,zh
+Maximum Weighted Spanning Tree,最大带权生成树,zh
+Maxout,Maxout,zh
+Maxout Unit,Maxout单元,zh
+MCTS Method,蒙特卡洛树搜索方法,zh
+Mean,均值,zh
+Mean Absolute Error,平均绝对误差,zh
+Mean And Covariance RBM,均值和协方差RBM,zh
+Mean Filed,平均场,zh
+Mean Filter,均值滤波,zh
+Mean Pooling,平均汇聚,zh
+Mean Product of Student t-Distribution,学生 t 分布均值乘积,zh
+Mean Squared Error,均方误差,zh
+Mean-Covariance Restricted Boltzmann Machine,均值-协方差受限玻尔兹曼机,zh
+Mean-Field,平均场,zh
+Mean-Squared Error,均方误差,zh
+Meanfield,均匀场,zh
+Measure Theory,测度论,zh
+Measure Zero,零测度,zh
+Mechanical Sympathy,机械同感，软硬件协同编程,zh
+Median,中位数,zh
+Memory,记忆,zh
+Memory Augmented Neural Network,记忆增强神经网络,zh
+Memory Capacity,记忆容量,zh
+Memory Cell,记忆元,zh
+Memory Network,记忆网络,zh
+Memory Segment,记忆片段,zh
+Mercer Kernel,Mercer 核,zh
+Merging,合并,zh
+Message,消息,zh
+Message Passing,消息传递,zh
+Message Passing Neural Network,消息传递神经网络,zh
+Message Passing Neural Networks,消息传递神经网络,zh
+Meta-Learner,元学习器,zh
+Meta-Learning,元学习,zh
+Meta-Optimization,元优化,zh
+Meta-Rule,元规则,zh
+Metric,指标,zh
+Metric Learning,度量学习,zh
+Micro Average,微平均,zh
+Micro-F1,微F1,zh
+Micro-P,微査准率,zh
+Micro-R,微查全率,zh
+Microarray Data,微阵列数据,zh
+Min-Max Normalization,最小最大值规范化,zh
+Mini Batch,小批次,zh
+Mini-Batch,小批次,zh
+Mini-Batch Gradient,小批量梯度,zh
+Mini-Batch Gradient Descent,小批量梯度下降法,zh
+Mini-Batch SGD,小批次随机梯度下降,zh
+Minibatch,小批量,zh
+Minibatch Stochastic,小批量随机,zh
+Minima,极小值,zh
+Minimal Description Length,最小描述长度,zh
+Minimax Game,极小极大博弈,zh
+Minimum,极小点,zh
+Mining,挖掘,zh
+Mining Out,挖掘,zh
+Minkowski Distance,闵可夫斯基距离,zh
+Misclassification Cost,误分类代价,zh
+Missing Values,缺失值,zh
+Mixing,混合,zh
+Mixing Time,混合时间,zh
+Mixture Density Network,混合密度网络,zh
+Mixture Distribution,混合分布,zh
+Mixture of Experts,混合专家模型,zh
+Mixture-of-Gaussian,高斯混合,zh
+ML Algorithm,机器学习算法,zh
+ML Modelling,机器学习建模,zh
+ML Potentials,机器学习势能,zh
+ML-Driven,机器学习驱动的,zh
+ML-Driven Optimization,机器学习驱动的最优化,zh
+MLP Neural Model,多层感知机神经模型,zh
+Modality,模态,zh
+Mode,峰值,zh
+Model,模型,zh
+Model Averaging,模型平均,zh
+Model Collapse,模型坍塌,zh
+Model Complexity,模型复杂度,zh
+Model Compression,模型压缩,zh
+Model Construction,模型构建,zh
+Model Evaluation,模型评估,zh
+Model Identifiability,模型可辨识性,zh
+Model Parallelism,模型并行,zh
+Model Parameter,模型参数,zh
+Model Performance,模型性能,zh
+Model Predictive Control,模型预测控制,zh
+Model Selection,模型选择,zh
+Model Statistics,模型统计,zh
+Model Training,模型训练,zh
+Model Validation,模型验证,zh
+Model-Agnostic Meta-Learning,模型无关的元学习,zh
+Model-Based Iterative Reconstruction,基于模型的迭代重建,zh
+Model-Based Learning,有模型学习,zh
+Model-Based Reinforcement Learning,基于模型的强化学习,zh
+Model-Construction,模型构建,zh
+Model-Free Learning,免模型学习,zh
+Model-Free Reinforcement Learning,模型无关的强化学习,zh
+Modelling Scenario,建模场景,zh
+Molecular Graph Theory,分子图论,zh
+Molecular Modelling,分子建模,zh
+Moment,矩,zh
+Moment Matching,矩匹配,zh
+Momentum,动量,zh
+Momentum Method,动量法,zh
+Monte Carlo,蒙特卡罗,zh
+Monte Carlo Estimate,蒙特卡罗估计,zh
+Monte Carlo Integration,蒙特卡罗积分,zh
+Monte Carlo Method,蒙特卡罗方法,zh
+Monte Carlo Tree Search,蒙特卡洛树搜索,zh
+Moore's Law,摩尔定律,zh
+Moore-Penrose Pseudoinverse,Moore-Penrose 伪逆,zh
+Moore’S Law,摩尔定律,zh
+Moral Graph,端正图,zh
+Moralization,道德化,zh
+Most General Unifier,最一般合一置换,zh
+Moving Average,移动平均,zh
+ms-QSBER-EL Model,基于人工神经网络组合的结构生物学效应定量关系多尺度模型,zh
+Multi-Agent Control System,多智能体控制系统,zh
+Multi-Armed Bandit Problem,多臂赌博机问题,zh
+Multi-Class Classification,多分类,zh
+Multi-Classifier System,多分类器系统,zh
+Multi-Core Desktop Computer,多核台式计算机,zh
+Multi-Dimensional Big Data Analysis,多维度大数据分析,zh
+Multi-Document Summarization,多文档摘要,zh
+Multi-Head Attention,多头注意力,zh
+Multi-Head Self-Attention,多头自注意力,zh
+Multi-Hop,多跳,zh
+Multi-Kernel Learning,多核学习,zh
+Multi-Label Classification,多标签分类,zh
+Multi-Label Learning,多标记学习,zh
+Multi-Layer Feed-Forward,多层前馈,zh
+Multi-layer feedforward neural network,多层前馈神经网络,zh
+Multi-Layer Feedforward Neural Networks,多层前馈神经网络,zh
+Multi-Layer Perceptron,多层感知机,zh
+Multi-Nominal Logistic Regression Model,多项对数几率回归模型,zh
+Multi-Objective Genetic Algorithm,多目标遗传算法,zh
+Multi-Objective Optimization,多目标优化,zh
+Multi-Prediction Deep Boltzmann Machine,多预测深度玻尔兹曼机,zh
+Multi-Reaction Synthesis,多反应合成,zh
+Multi-Response Linear Regression,多响应线性回归,zh
+Multi-View Learning,多视图学习,zh
+Multicollinearity,多重共线性,zh
+Multilayer Perceptron,多层感知机,zh
+Multimodal,多峰值,zh
+Multimodal Learning,多模态学习,zh
+Multinomial Distribution,多项分布,zh
+Multinoulli Distribution,Multinoulli分布,zh
+Multinoulli Output Distribution,Multinoulli输出分布,zh
+Multiple Dimensional Scaling,多维缩放,zh
+Multiple Linear Regression,多元线性回归,zh
+Multitask Learning,多任务学习,zh
+Multivariate Decision Tree,多变量决策树,zh
+Multivariate Gaussian Distribution,多元高斯分布,zh
+Multivariate Normal Distribution,多元正态分布,zh
+Multivariate Regression,多变量回归,zh
+Mutual Information,互信息,zh
+N-Dimensional Space,N维空间,zh
+N-Gram,N元,zh
+N-Gram Feature,N元特征,zh
+N-Gram Model,N元模型,zh
+Naive Bayes,朴素贝叶斯,zh
+Naive Bayes Algorithm,朴素贝叶斯算法,zh
+Naive Bayes Classifier,朴素贝叶斯分类器,zh
+Naive Bayesian,朴素贝叶斯,zh
+Naive Bayesian Methods,朴素贝叶斯方法,zh
+Named Entity Recognition,命名实体识别,zh
+Named Entity Recognition，NER,命名实体识别,zh
+Narrow Convolution,窄卷积,zh
+Nash Equilibrium,纳什均衡,zh
+Nash Reversion,纳什回归,zh
+Nats,奈特,zh
+Natural Exponential Decay,自然指数衰减,zh
+Natural Language Generation,自然语言生成,zh
+Natural Language Processing,自然语言处理,zh
+Natural Language Processing (NLP),自然语言处理,zh
+Nearest Neighbor,最近邻,zh
+Nearest Neighbor Classifier,最近邻分类器,zh
+Nearest Neighbor Graph,最近邻图,zh
+Nearest Neighbor Regression,最近邻回归,zh
+Nearest Neighbors,近邻,zh
+Nearest Neighbour Model,近邻模型,zh
+Nearest-Neighbor Search,最近邻搜索,zh
+Negative Class,负类,zh
+Negative Correlation,负相关法,zh
+Negative Definite,负定,zh
+Negative Log Likelihood,负对数似然函数,zh
+Negative Part Function,负部函数,zh
+Negative Phase,负相,zh
+Negative Predictive Value,阴性预测值,zh
+Negative Sample,负例,zh
+Negative Sampling,负采样,zh
+Negative Semidefinite,半负定,zh
+Neighbourhood Component Analysis,近邻成分分析,zh
+Nesterov Accelerated Gradient,Nesterov加速梯度,zh
+Nesterov Momentum,Nesterov动量法,zh
+Net Activation,净活性值,zh
+Net Input,净输入,zh
+Network,网络,zh
+Network Architecture,网络结构,zh
+Network Capacity,网络容量,zh
+Network Geometry,网络几何,zh
+Neural Architecture Search,神经架构搜索,zh
+Neural Auto-Regressive Density Estimator,神经自回归密度估计器,zh
+Neural Auto-Regressive Network,神经自回归网络,zh
+Neural Language Model,神经语言模型,zh
+Neural Machine Translation,神经机器翻译,zh
+Neural Model,神经模型,zh
+Neural Network,神经网络,zh
+Neural Turing Machine,神经图灵机,zh
+Neural Turing Machines,神经图灵机,zh
+Neural-Network-Based Function,基于神经网络的函数,zh
+Neurodynamics,神经动力学,zh
+Neuromorphic Computing,神经形态计算,zh
+Neuron,神经元,zh
+Neurons,神经元,zh
+Newton Method,牛顿法,zh
+No Free Lunch Theorem,没有免费午餐定理,zh
+Node,结点,zh
+Noise,噪声,zh
+Noise Distribution,噪声分布,zh
+Noise Filters,噪声过滤器,zh
+Noise-Contrastive Estimation,噪声对比估计,zh
+Noise-Free,无噪的,zh
+Nominal Attribute,列名属性,zh
+Non-Autoregressive Process,非自回归过程,zh
+Non-Convex Optimization,非凸优化,zh
+Non-Informative Prior,无信息先验,zh
+Non-Linear,非线性,zh
+Non-Linear Correlation,非线性相关,zh
+Non-Linear Model,非线性模型,zh
+Non-Linear Oscillation,非线性振荡,zh
+Non-Linear Support Vector Machine,非线性支持向量机,zh
+Non-Linearity,非线性,zh
+Non-Metric Distance,非度量距离,zh
+Non-Negative Matrix Factorization,非负矩阵分解,zh
+Non-Ordinal Attribute,无序属性,zh
+Non-Parametric,非参数,zh
+Non-Parametric Algorithm,非参数化学习算法,zh
+Non-Parametric Model,非参数化模型,zh
+Non-Probabilistic Model,非概率模型,zh
+Non-Safety-Critical Applications,非安全关键型应用,zh
+Non-Saturating Game,非饱和博弈,zh
+Non-Separable,不可分,zh
+Non-Steady-State,非稳态,zh
+Non-Stochastic,非随机的,zh
+Non-Template,非模板,zh
+Non-Template Methods,非模板方法,zh
+Non-Zero Weight,非零权重,zh
+Nonconvex,非凸,zh
+Nondistributed,非分布式,zh
+Nondistributed Representation,非分布式表示,zh
+Nonlinear Autoregressive With Exogenous Inputs Model,有外部输入的非线性自回归模型,zh
+Nonlinear Conjugate Gradients,非线性共轭梯度,zh
+Nonlinear Independent Components Estimation,非线性独立成分估计,zh
+Nonlinear Programming,非线性规划,zh
+Nonparametric Density Estimation,非参数密度估计,zh
+Norm,范数,zh
+Norm-Preserving,范数保持性,zh
+Normal Distribution,正态分布,zh
+Normal Equation,正规方程,zh
+Normalization,规范化,zh
+Normalization Factor,规范化因子,zh
+Normalized,规范化的,zh
+Normalized Initialization,标准初始化,zh
+Nuclear Magnetic Resonance,核磁共振,zh
+Nuclear Norm,核范数,zh
+Null Space,零空间,zh
+Number of Epochs,轮数,zh
+Numerator Layout,分子布局,zh
+Numeric Value,数值,zh
+Numerical Attribute,数值属性,zh
+Numerical Differentiation,数值微分,zh
+Numerical Method,数值方法,zh
+Numerical Optimization,数值优化,zh
+Object Detection,目标检测,zh
+Object Recognition,对象识别,zh
+Objective,目标,zh
+Objective Function,目标函数,zh
+Oblique Decision Tree,斜决策树,zh
+Observable Variable,观测变量,zh
+Observation Sequence,观测序列,zh
+Occam's Razor,奥卡姆剃刀,zh
+Odds,几率,zh
+Off-Policy,异策略,zh
+Offline Inference,离线推断,zh
+Offset,偏移量,zh
+Offset Vector,偏移向量,zh
+On-Policy,同策略,zh
+On-The-Fly Optimization,运行中优化,zh
+One-Dependent Estimator,独依赖估计,zh
+One-Hot,独热,zh
+One-Hot Vector,独热向量,zh
+One-Shot Learning,单试学习,zh
+Online,在线,zh
+Online Inference,在线推断,zh
+Online Learning,在线学习,zh
+Open-Source,开源,zh
+Open-Source Dataset,开源数据集,zh
+Operation,操作,zh
+Operator,运算符,zh
+Optimal Capacity,最佳容量,zh
+Optimization,最优化,zh
+Optimization Landscape,优化地形,zh
+Optimizer,优化器,zh
+Ordered Rule,带序规则,zh
+Ordinal Attribute,有序属性,zh
+Origin,原点,zh
+Orthogonal,正交,zh
+Orthogonal Initialization,正交初始化,zh
+Orthogonal Matrix,正交矩阵,zh
+Orthonormal,标准正交,zh
+Others,其他,zh
+Out-Of-Bag Estimate,包外估计,zh
+Outer Product,外积,zh
+Outlier,异常点,zh
+Output,输出,zh
+Output Gate,输出门,zh
+Output Layer,输出层,zh
+Output Smearing,输出调制法,zh
+Output Space,输出空间,zh
+Over-Parameterized,过度参数化,zh
+Overcomplete,过完备,zh
+Overestimation,过估计,zh
+Overfitting,过拟合,zh
+Overfitting Regime,过拟合机制,zh
+Overflow,上溢,zh
+Oversampling,过采样,zh
+PAC Learning,PAC学习,zh
+Pac-Learnable,PAC可学习,zh
+Padding,填充,zh
+Paired t -Test,成对 t 检验,zh
+Pairwise,成对型,zh
+Pairwise Markov Property,成对马尔可夫性,zh
+Parallel Distributed Processing,分布式并行处理,zh
+Parallel Tempering,并行回火,zh
+Parameter,参数,zh
+Parameter Estimation,参数估计,zh
+Parameter Server,参数服务器,zh
+Parameter Sharing,参数共享,zh
+Parameter Space,参数空间,zh
+Parameter Tuning,调参,zh
+Parametric Case,有参情况,zh
+Parametric Density Estimation,参数密度估计,zh
+Parametric Model,参数化模型,zh
+Parametric ReLU,参数化修正线性单元,zh
+Parse Tree,解析树,zh
+Part-Of-Speech Tagging,词性标注,zh
+Partial Derivative,偏导数,zh
+Partially Observable Markov Decision Processes,部分可观测马尔可夫决策过程,zh
+Particle Swarm Optimization,粒子群优化算法,zh
+Partition,划分,zh
+Partition Function,配分函数,zh
+Path,路径,zh
+Pattern,模式,zh
+Pattern Recognition,模式识别,zh
+Penalty Term,罚项,zh
+Perceptron,感知机,zh
+Performance Measure,性能度量,zh
+Performance measure/metrics,性能度量,zh
+Periodic,周期的,zh
+Permutation Invariant,置换不变性,zh
+Perplexity,困惑度,zh
+Persistent Contrastive Divergence,持续性对比散度,zh
+Phoneme,音素,zh
+Phonetic,语音,zh
+Pictorial Structure,图形结构,zh
+Piecewise,分段,zh
+Piecewise Constant Decay,分段常数衰减,zh
+Pipeline,流水线,zh
+Plate Notation,板块表示,zh
+Plug And Play Generative Network,即插即用生成网络,zh
+Plurality Voting,相对多数投票,zh
+Point Estimator,点估计,zh
+Pointer Network,指针网络,zh
+Polarity Detection,极性检测,zh
+Policy,策略,zh
+Policy Evaluation,策略评估,zh
+Policy Gradient,策略梯度,zh
+Policy Improvement,策略改进,zh
+Policy Iteration,策略迭代,zh
+Policy Search,策略搜索,zh
+Polynomial Basis Function,多项式基函数,zh
+Polynomial Kernel Function,多项式核函数,zh
+Polysemy,一词多义性,zh
+Pool,汇聚,zh
+Pooling,汇聚,zh
+Pooling Function,汇聚函数,zh
+Pooling Layer,汇聚层,zh
+Poor Conditioning,病态条件,zh
+Position Embedding,位置嵌入,zh
+Positional Encoding,位置编码,zh
+Positive Class,正类,zh
+Positive Definite,正定,zh
+Positive Definite Kernel Function,正定核函数,zh
+Positive Definite Matrix,正定矩阵,zh
+Positive Part Function,正部函数,zh
+Positive Phase,正相,zh
+Positive Recurrent,正常返的,zh
+Positive Sample,正例,zh
+Positive Semidefinite,半正定,zh
+Positive-Semidefinite Matrix,半正定矩阵,zh
+Post-Hoc Test,后续检验,zh
+Post-Pruning,后剪枝,zh
+Posterior Distribution,后验分布,zh
+Posterior Inference,后验推断,zh
+Posterior Probability,后验概率,zh
+Potential Function,势函数,zh
+Power Method,幂法,zh
+PR Curve,P-R曲线,zh
+Pre-Trained Initialization,预训练初始化,zh
+Pre-Training,预训练,zh
+Precision,查准率,zh
+Precision Matrix,精度矩阵,zh
+Predicted Label,预测值,zh
+Prediction,预测,zh
+Prediction Accuracy,预测准确率,zh
+Predictive Sparse Decomposition,预测稀疏分解,zh
+Predictor,预测器,zh
+Prepruning,预剪枝,zh
+Pretrained Language Model,预训练语言模型,zh
+Primal Problem,主问题,zh
+Primary Visual Cortex,初级视觉皮层,zh
+Principal Component Analysis,主成分分析,zh
+Principal component analysis (PCA),主成分分析,zh
+Principle Of Multiple Explanations,多释原则,zh
+Prior,先验,zh
+Prior Knowledge,先验知识,zh
+Prior Probability,先验概率,zh
+Prior Probability Distribution,先验概率分布,zh
+Prior Pseudo-Counts,伪计数,zh
+Prior Shift,先验偏移,zh
+Priority Rule,优先级规则,zh
+Probabilistic Context-Free Grammar,概率上下文无关文法,zh
+Probabilistic Density Estimation,概率密度估计,zh
+Probabilistic Generative Model,概率生成模型,zh
+Probabilistic Graphical Model,概率图模型,zh
+Probabilistic Latent Semantic Analysis,概率潜在语义分析,zh
+Probabilistic Latent Semantic Indexing,概率潜在语义索引,zh
+Probabilistic Model,概率模型,zh
+Probabilistic PCA,概率PCA,zh
+Probabilistic Undirected Graphical Model,概率无向图模型,zh
+Probability,概率,zh
+Probability Density Function,概率密度函数,zh
+Probability Distribution,概率分布,zh
+Probability Mass Function,概率质量函数,zh
+Probability Model Estimation,概率模型估计,zh
+Probably Approximately Correct,概率近似正确,zh
+Product of Expert,专家之积,zh
+Product Rule,乘法法则,zh
+Properly PAC Learnable,恰PAC可学习,zh
+Proportional,成比例,zh
+Proposal Distribution,提议分布,zh
+Propositional Atom,原子命题,zh
+Propositional Rule,命题规则,zh
+Protein Folding,蛋白折叠,zh
+Prototype-Based Clustering,原型聚类,zh
+Proximal Gradient Descent,近端梯度下降,zh
+Pruning,剪枝,zh
+Pseudo-Label,伪标记,zh
+Pseudolikelihood,伪似然,zh
+Q Function,Q函数,zh
+Q-Learning,Q学习,zh
+Q-Network,Q网络,zh
+Quadratic Loss Function,平方损失函数,zh
+Quadratic Programming,二次规划,zh
+Quadrature Pair,象限对,zh
+Quantized Neural Network,量子化神经网络,zh
+Quantum Chemistry,量子化学,zh
+Quantum Computer,量子计算机,zh
+Quantum Computing,量子计算,zh
+Quantum Machine Learning,量子机器学习,zh
+Quantum Mechanics,量子力学,zh
+Quantum Theory,量子理论,zh
+Quasi Newton Method,拟牛顿法,zh
+Quasi-Concave,拟凹,zh
+Query,查询,zh
+Query Vector,查询向量,zh
+Query-Key-Value,查询-键-值,zh
+Radial Basis Function,径向基函数,zh
+Radial Basis Function (RBF),径向基函数,zh
+Random Access Memory,随机访问存储,zh
+Random Field,随机场,zh
+Random Forest,随机森林,zh
+Random Forest Algorithm,随机森林算法,zh
+Random Initialization,随机初始化,zh
+Random Sampling,随机采样,zh
+Random Search,随机搜索,zh
+Random Selection,随机选择,zh
+Random Subspace,随机子空间,zh
+Random Variable,随机变量,zh
+Random Walk,随机游走,zh
+Range,值域,zh
+Rank,秩,zh
+Ratio Matching,比率匹配,zh
+Raw Datasets,原始数据集,zh
+Raw Feature,原始特征,zh
+Re-Balance,再平衡,zh
+Re-Sampling,重采样,zh
+Re-Weighting,重赋权,zh
+Readout Function,读出函数,zh
+Real-Time Recurrent Learning,实时循环学习,zh
+Recall,查全率,zh
+Recall-Oriented Understudy For Gisting Evaluation,ROUGE,zh
+Receiver Operating Characteristic,受试者工作特征,zh
+Receptive Field,感受野,zh
+Recirculation,再循环,zh
+Recognition Weight,认知权重,zh
+Recommendation system,推荐系统,zh
+Recommender System,推荐系统,zh
+Reconstruction,重构,zh
+Reconstruction Error,重构误差,zh
+Rectangular Diagonal Matrix,矩形对角矩阵,zh
+Rectified Linear,整流线性,zh
+Rectified Linear Transformation,整流线性变换,zh
+Rectified Linear Unit,修正线性单元,zh
+Rectified Linear Unit (ReLu),线性修正单元,zh
+Rectifier Network,整流网络,zh
+Recurrence,循环,zh
+Recurrent Convolutional Network,循环卷积网络,zh
+Recurrent Multi-Layer Perceptron,循环多层感知器,zh
+Recurrent Network,循环网络,zh
+Recurrent Neural Network,循环神经网络,zh
+Recursive Neural Network,递归神经网络,zh
+Reducible,可约的,zh
+Redundant Feature,冗余特征,zh
+Reference Model,参考模型,zh
+Region,区域,zh
+Regression,回归,zh
+Regularization,正则化,zh
+Regularizer,正则化项,zh
+Reinforcement Learning,强化学习,zh
+Rejection Sampling,拒绝采样,zh
+Relation,关系,zh
+Relational Database,关系型数据库,zh
+Relative Entropy,相对熵,zh
+Relevant Feature,相关特征,zh
+Reparameterization,再参数化,zh
+Reparametrization Trick,重参数化技巧,zh
+Replay Buffer,经验池,zh
+Representation,表示,zh
+Representation Learning,表示学习,zh
+Representational Capacity,表示容量,zh
+Representer Theorem,表示定理,zh
+Reproducing Kernel Hilbert Space,再生核希尔伯特空间,zh
+Rescaling,再缩放,zh
+Reservoir Computing,储层计算,zh
+Reset Gate,重置门,zh
+Residual Blocks,残差块,zh
+Residual Connection,残差连接,zh
+Residual Mapping,残差映射,zh
+Residual Network,残差网络,zh
+Residual Unit,残差单元,zh
+Residue Function,残差函数,zh
+Resolution Quotient,归结商,zh
+Restricted Boltzmann Machine,受限玻尔兹曼机,zh
+Restricted Isometry Property,限定等距性,zh
+Return,总回报,zh
+Reverse Correlation,反向相关,zh
+Reverse KL Divergence,逆向KL散度,zh
+Reverse Mode Accumulation,反向模式累加,zh
+Reversible Markov Chain,可逆马尔可夫链,zh
+Reward,奖励,zh
+Reward Function,奖励函数,zh
+Ridge Regression,岭回归,zh
+Riemann Integral,黎曼积分,zh
+Right Eigenvector,右特征向量,zh
+Right Singular Vector,右奇异向量,zh
+Risk,风险,zh
+Risk Function,风险函数,zh
+Robustness,稳健性,zh
+Root Mean Square Errors,均方根,zh
+Root Node,根结点,zh
+Round-Off Error,舍入误差,zh
+Row,行,zh
+Rule Engine,规则引擎,zh
+Rule Learning,规则学习,zh
+S-Fold Cross Validation,S 折交叉验证,zh
+Saccade,扫视,zh
+Saddle Point,鞍点,zh
+Saddle-Free Newton Method,无鞍牛顿法,zh
+Saliency Map,显著图,zh
+Saliency-Based Attention,基于显著性的注意力,zh
+Same,相同,zh
+Sample,样本,zh
+Sample Complexity,样本复杂度,zh
+Sample Mean,样本均值,zh
+Sample Space,样本空间,zh
+Sample Variance,样本方差,zh
+Sampling,采样,zh
+Sampling Method,采样法,zh
+Saturate,饱和,zh
+Saturating Function,饱和函数,zh
+Scalar,标量,zh
+Scale Invariance,尺度不变性,zh
+Scaling,缩放,zh
+Scatter Matrix,散布矩阵,zh
+Scheduled Sampling,计划采样,zh
+Score,得分,zh
+Score Function,评分函数,zh
+Score Matching,分数匹配,zh
+Second Derivative,二阶导数,zh
+Second Derivative Test,二阶导数测试,zh
+Second Layer,第二层,zh
+Second-Order Method,二阶方法,zh
+Selective Attention,选择性注意力,zh
+Selective Ensemble,选择性集成,zh
+Self Information,自信息,zh
+Self-Attention,自注意力,zh
+Self-Attention Model,自注意力模型,zh
+Self-Contrastive Estimation,自对比估计,zh
+Self-Driving,自动驾驶,zh
+Self-Gated,自门控,zh
+Self-Organizing Map,自组织映射网,zh
+Self-Taught Learning,自学习,zh
+Self-Training,自训练,zh
+Semantic Gap,语义鸿沟,zh
+Semantic Hashing,语义哈希,zh
+Semantic Segmentation,语义分割,zh
+Semantic Similarity,语义相似度,zh
+Semi-Definite Programming,半正定规划,zh
+Semi-Naive Bayes Classifiers,半朴素贝叶斯分类器,zh
+Semi-Restricted Boltzmann Machine,半受限玻尔兹曼机,zh
+Semi-Supervised,半监督,zh
+Semi-Supervised Clustering,半监督聚类,zh
+Semi-Supervised Learning,半监督学习,zh
+Semi-Supervised Support Vector Machine,半监督支持向量机,zh
+Sentiment Analysis,情感分析,zh
+Separable,可分离的,zh
+Separate,分离的,zh
+Separating Hyperplane,分离超平面,zh
+Separation,分离,zh
+Sequence Labeling,序列标注,zh
+Sequence To Sequence Learning,序列到序列学习,zh
+Sequence-Function,序列-功能,zh
+Sequence-To-Sequence,序列到序列,zh
+Sequential Covering,序贯覆盖,zh
+Sequential Minimal Optimization,序列最小最优化,zh
+Sequential Model-Based Optimization,时序模型优化,zh
+Sequential Partitioning,顺序分区,zh
+Setting,情景,zh
+Shadow Circuit,浅度回路,zh
+Shallow Learning,浅层学习,zh
+Shannon Entropy,香农熵,zh
+Shannons,香农,zh
+Shaping,塑造,zh
+Sharp Minima,尖锐最小值,zh
+Shattering,打散,zh
+Shift Invariance,平移不变性,zh
+Short-Term Memory,短期记忆,zh
+Shortcut Connection,直连边,zh
+Shortlist,短列表,zh
+Siamese Network,孪生网络,zh
+Sigmoid,Sigmoid（一种激活函数）,zh
+Sigmoid Belief Network,Sigmoid信念网络,zh
+Sigmoid Curve,S 形曲线,zh
+Sigmoid Function,Sigmoid函数,zh
+Sign Function,符号函数,zh
+Signed Distance,带符号距离,zh
+Similarity,相似度,zh
+Similarity Measure,相似度度量,zh
+Simple Cell,简单细胞,zh
+Simple Recurrent Network,简单循环网络,zh
+Simple Recurrent Neural Network,简单循环神经网络,zh
+Simplex,单纯形,zh
+Simulated Annealing,模拟退火,zh
+Simulation,仿真,zh
+Simultaneous Localization And Mapping,即时定位与地图构建,zh
+Single Component Metropolis-Hastings,单分量Metropolis-Hastings,zh
+Single Linkage,单连接,zh
+Singular,奇异的,zh
+Singular Value,奇异值,zh
+Singular Value Decomposition,奇异值分解,zh
+Singular Vector,奇异向量,zh
+Size,大小,zh
+Skip Connection,跳跃连接,zh
+Skip-Gram Model,跳元模型,zh
+Skip-Gram Model With Negative Sampling,跳元模型加负采样,zh
+Slack Variable,松弛变量,zh
+Slow Feature Analysis,慢特征分析,zh
+Slowness Principle,慢性原则,zh
+Smoothing,平滑,zh
+Smoothness Prior,平滑先验,zh
+Soft Attention Mechanism,软性注意力机制,zh
+Soft Clustering,软聚类,zh
+Soft Margin,软间隔,zh
+Soft Margin Maximization,软间隔最大化,zh
+Soft Target,软目标,zh
+Soft Voting,软投票,zh
+Softmax,Softmax,zh
+Softmax Function,Softmax函数,zh
+Softmax Regression,Softmax回归,zh
+Softmax Unit,Softmax单元,zh
+Softplus,Softplus,zh
+Softplus Function,Softplus函数,zh
+Source Domain,源领域,zh
+Span,张成子空间,zh
+Sparse,稀疏,zh
+Sparse Activation,稀疏激活,zh
+Sparse Auto-Encoder,稀疏自编码器,zh
+Sparse Coding,稀疏编码,zh
+Sparse Connectivity,稀疏连接,zh
+Sparse dictionary learning,稀松字典学习,zh
+Sparse Initialization,稀疏初始化,zh
+Sparse Interactions,稀疏交互,zh
+Sparse Representation,稀疏表示,zh
+Sparse Weights,稀疏权重,zh
+Sparsity,稀疏性,zh
+Specialization,特化,zh
+Spectral Clustering,谱聚类,zh
+Spectral Radius,谱半径,zh
+Speech Recognition,语音识别,zh
+Sphering,Sphering,zh
+Spike And Slab,尖峰和平板,zh
+Spike And Slab RBM,尖峰和平板RBM,zh
+Spiking Neural Nets,脉冲神经网络,zh
+Splitting Point,切分点,zh
+Splitting Variable,切分变量,zh
+Spurious Modes,虚假模态,zh
+Square,方阵,zh
+Square Loss,平方损失,zh
+Squared Euclidean Distance,欧氏距离平方,zh
+Squared Exponential,平方指数,zh
+Squashing Function,挤压函数,zh
+Stability,稳定性,zh
+Stability-Plasticity Dilemma,可塑性-稳定性窘境,zh
+Stable Base Learner,稳定基学习器,zh
+Stacked Auto-Encoder,堆叠自编码器,zh
+Stacked Deconvolutional Network,堆叠解卷积网络,zh
+Stacked Recurrent Neural Network,堆叠循环神经网络,zh
+Standard Basis,标准基,zh
+Standard Deviation,标准差,zh
+Standard Error,标准差,zh
+Standard Normal Distribution,标准正态分布,zh
+Standardization,标准化,zh
+State,状态,zh
+State Action Reward State Action,SARSA算法,zh
+State Sequence,状态序列,zh
+State Space,状态空间,zh
+State Value Function,状态值函数,zh
+State-Action Value Function,状态-动作值函数,zh
+Statement,声明,zh
+Static Computational Graph,静态计算图,zh
+Static Game,静态博弈,zh
+Stationary,平稳的,zh
+Stationary Distribution,平稳分布,zh
+Stationary Point,驻点,zh
+Statistic Efficiency,统计效率,zh
+Statistical Learning,统计学习,zh
+Statistical Learning Theory,统计学习理论,zh
+Statistical Machine Learning,统计机器学习,zh
+Statistical Relational Learning,统计关系学习,zh
+Statistical Simulation Method,统计模拟方法,zh
+Statistics,统计量,zh
+Status Feature Function,状态特征函数,zh
+Steepest Descent,最速下降法,zh
+Step Decay,阶梯衰减,zh
+Step function,阶跃函数,zh
+Stochastic,随机,zh
+Stochastic Curriculum,随机课程,zh
+Stochastic Dynamical System,随机动力系统,zh
+Stochastic Gradient Ascent,随机梯度上升,zh
+Stochastic Gradient Descent,随机梯度下降,zh
+Stochastic Gradient Descent With Warm Restarts,带热重启的随机梯度下降,zh
+Stochastic Matrix,随机矩阵,zh
+Stochastic Maximum Likelihood,随机最大似然,zh
+Stochastic Neighbor Embedding,随机近邻嵌入,zh
+Stochastic Neural Network,随机神经网络,zh
+Stochastic Policy,随机性策略,zh
+Stochastic Process,随机过程,zh
+Stop Words,停用词,zh
+Stratified Sampling,分层采样,zh
+Stream,流,zh
+Stride,步幅,zh
+String Kernel Function,字符串核函数,zh
+Strong Classifier,强分类器,zh
+Strong Duality,强对偶性,zh
+Strongly Connected Graph,强连通图,zh
+Strongly Learnable,强可学习,zh
+Structural Risk,结构风险,zh
+Structural Risk Minimization,结构风险最小化,zh
+Structure Learning,结构学习,zh
+Structured Learning,结构化学习,zh
+Structured Probabilistic Model,结构化概率模型,zh
+Structured Variational Inference,结构化变分推断,zh
+Student Network,学生网络,zh
+Sub-Optimal,次最优,zh
+Subatomic,亚原子,zh
+Subsample,子采样,zh
+Subsampling,下采样,zh
+Subsampling Layer,子采样层,zh
+Subset Evaluation,子集评价,zh
+Subset Search,子集搜索,zh
+Subspace,子空间,zh
+Substitution,置换,zh
+Successive Halving,逐次减半,zh
+Sum Rule,求和法则,zh
+Sum-Product,和积,zh
+Sum-Product Network,和-积网络,zh
+Super-Parent,超父,zh
+Supervised,监督,zh
+Supervised Learning,监督学习,zh
+Supervised Learning Algorithm,监督学习算法,zh
+Supervised Model,监督模型,zh
+Supervised Pretraining,监督预训练,zh
+Support Vector,支持向量,zh
+Support Vector Expansion,支持向量展式,zh
+Support Vector Machine,支持向量机,zh
+Support Vector Machine (SVM),支持向量机,zh
+Support Vector Regression,支持向量回归,zh
+Surrogat Loss,替代损失,zh
+Surrogate Function,替代函数,zh
+Surrogate Loss Function,代理损失函数,zh
+Symbol,符号,zh
+Symbolic Differentiation,符号微分,zh
+Symbolic Learning,符号学习,zh
+Symbolic Representation,符号表示,zh
+Symbolism,符号主义,zh
+Symmetric,对称,zh
+Symmetric Matrix,对称矩阵,zh
+Synonymy,多词一义性,zh
+Synset,同义词集,zh
+Synthetic Feature,合成特征,zh
+T-Distribution Stochastic Neighbour Embedding,T分布随机近邻嵌入,zh
+Tabular Value Function,表格值函数,zh
+Tagging,标注,zh
+Tangent Distance,切面距离,zh
+Tangent Plane,切平面,zh
+Tangent Propagation,正切传播,zh
+Target,目标,zh
+Target Domain,目标领域,zh
+Taylor,泰勒,zh
+Taylor's Formula,泰勒公式,zh
+Teacher Forcing,强制教学,zh
+Teacher Network,教师网络,zh
+Temperature,温度,zh
+Tempered Transition,回火转移,zh
+Tempering,回火,zh
+Temporal-Difference Learning,时序差分学习,zh
+Tensor,张量,zh
+Tensor Processing Units,张量处理单元,zh
+Term Frequency-Inverse Document Frequency,单词频率-逆文本频率,zh
+Terminal State,终止状态,zh
+Test Data,测试数据,zh
+Test Error,测试误差,zh
+Test Sample,测试样本,zh
+Test Set,测试集,zh
+The Collider Case,碰撞情况,zh
+The Global Minimum,全局最小值,zh
+Threshold,阈值,zh
+Threshold Logic Unit,阈值逻辑单元,zh
+Threshold-Moving,阈值移动,zh
+Tied Weight,捆绑权重,zh
+Tikhonov Regularization,Tikhonov正则化,zh
+Tiled Convolution,平铺卷积,zh
+Time Delay Neural Network,时延神经网络,zh
+Time Homogenous Markov Chain,时间齐次马尔可夫链,zh
+Time Step,时间步,zh
+Toeplitz Matrix,Toeplitz矩阵,zh
+Token,词元,zh
+Tokenization,词元化,zh
+Tokenize,词元化,zh
+Tokenizer,词元分析器,zh
+Tolerance,容差,zh
+Top-Down,自顶向下,zh
+Topic,话题,zh
+Topic Model,话题模型,zh
+Topic Modeling,话题分析,zh
+Topic Vector Space,话题向量空间,zh
+Topic Vector Space Model,话题向量空间模型,zh
+Topic-Document Matrix,话题-文本矩阵,zh
+Topographic ICA,地质ICA,zh
+Total Cost,总体代价,zh
+Trace,迹,zh
+Tractable,易处理的,zh
+Training,训练,zh
+Training Data,训练数据,zh
+Training Error,训练误差,zh
+Training Instance,训练实例,zh
+Training Sample,训练样本,zh
+Training Set,训练集,zh
+Trajectory,轨迹,zh
+Transcribe,转录,zh
+Transcription System,转录系统,zh
+Transductive Learning,直推学习,zh
+Transductive Transfer Learning,直推迁移学习,zh
+Transfer Learning,迁移学习,zh
+Transform,变换,zh
+Transformer,Transformer,zh
+Transformer Model,Transformer模型,zh
+Transition,转移,zh
+Transition Kernel,转移核,zh
+Transition Matrix,状态转移矩阵,zh
+Transition Probability,转移概率,zh
+Transpose,转置,zh
+Transposed Convolution,转置卷积,zh
+Tree-Structured LSTM,树结构的长短期记忆模型,zh
+Treebank,树库,zh
+Trial,试验,zh
+Trial & error,试错法,zh
+Trial And Error,试错,zh
+Triangle Inequality,三角不等式,zh
+Triangular Cyclic Learning Rate,三角循环学习率,zh
+Triangulate,三角形化,zh
+Triangulated Graph,三角形化图,zh
+Trigram,三元语法,zh
+True Negative,真负例,zh
+True Negative Rate (TNR),真负例率,zh
+True Positive,真正例,zh
+True Positive Rate,真正例率,zh
+True Positive Rate (TPR),真正例率,zh
+Truncated Singular Value Decomposition,截断奇异值分解,zh
+Truncation Error,截断误差,zh
+Turing Completeness,图灵完备,zh
+Turing Machine,图灵机,zh
+Turing Test,图灵测试,zh
+Twice-Learning,二次学习,zh
+Two-Dimensional Array,二维数组,zh
+Ugly Duckling Theorem,丑小鸭定理,zh
+Unbiased,无偏,zh
+Unbiased Estimate,无偏估计,zh
+Unbiased Sample Variance,无偏样本方差,zh
+Unconstrained Optimization,无约束优化,zh
+Undercomplete,欠完备,zh
+Underdetermined,欠定的,zh
+Underestimation,欠估计,zh
+Underfitting,欠拟合,zh
+Underfitting Regime,欠拟合机制,zh
+Underflow,下溢,zh
+Underlying,潜在,zh
+Underlying Cause,潜在成因,zh
+Undersampling,欠采样,zh
+Understandability,可理解性,zh
+Undirected,无向,zh
+Undirected Graph,无向图,zh
+Undirected Graphical Model,无向图模型,zh
+Undirected Model,无向模型,zh
+Unequal Cost,非均等代价,zh
+Unfolded Graph,展开图,zh
+Unfolding,展开,zh
+Unidirectional Language Model,单向语言模型,zh
+Unification,合一,zh
+Uniform Distribution,均匀分布,zh
+Uniform Sampling,均匀采样,zh
+Uniform Stability,均匀稳定性,zh
+Unigram,一元语法,zh
+Unimodal,单峰值,zh
+Unit,单元,zh
+Unit Norm,单位范数,zh
+Unit Test,单元测试,zh
+Unit Variance,单位方差,zh
+Unit Vector,单位向量,zh
+Unit-Step Function,单位阶跃函数,zh
+Unitary Matrix,酉矩阵,zh
+Univariate Decision Tree,单变量决策树,zh
+Universal Approximation Theorem,通用近似定理,zh
+Universal Approximator,通用近似器,zh
+Universal Function Approximator,通用函数近似器,zh
+Unknown Token,未知词元,zh
+Unlabeled,未标记,zh
+Unnormalized Probability Function,未规范化概率函数,zh
+Unprojection,反投影,zh
+Unshared Convolution,非共享卷积,zh
+Unsupervised,无监督,zh
+Unsupervised Feature Learning,无监督特征学习,zh
+Unsupervised Layer-Wise Training,无监督逐层训练,zh
+Unsupervised Learning,无监督学习,zh
+Unsupervised Learning Algorithm,无监督学习算法,zh
+Unsupervised Pretraining,无监督预训练,zh
+Update Gate,更新门,zh
+Update Model Parameter,迭代模型参数,zh
+Upper Confidence Bounds,上置信界限,zh
+Upsampling,上采样,zh
+V-Structure,V型结构,zh
+Valid,有效,zh
+Validation Set,验证集,zh
+Validity Index,有效性指标,zh
+Value Function,价值函数,zh
+Value Function Approximation,值函数近似,zh
+Value Iteration,值迭代,zh
+Vanishing And Exploding Gradient Problem,梯度消失与爆炸问题,zh
+Vanishing Gradient,梯度消失,zh
+Vanishing Gradient Problem,梯度消失问题,zh
+Vapnik-Chervonenkis Dimension,VC维,zh
+Variable Elimination,变量消去,zh
+Variance,方差,zh
+Variance Reduction,方差减小,zh
+Variance Scaling,方差缩放,zh
+Variational Autoencoder,变分自编码器,zh
+Variational Bayesian,变分贝叶斯,zh
+Variational Derivative,变分导数,zh
+Variational Distribution,变分分布,zh
+Variational Dropout,变分暂退法,zh
+Variational EM Algorithm,变分EM算法,zh
+Variational Free Energy,变分自由能,zh
+Variational Inference,变分推断,zh
+Vector,向量,zh
+Vector Space,向量空间,zh
+Vector Space Model,向量空间模型,zh
+Vectorization,向量化,zh
+Version Control,版本控制,zh
+Version Space,版本空间,zh
+Virtual Adversarial Example,虚拟对抗样本,zh
+Virtual Adversarial Training,虚拟对抗训练,zh
+Visible Layer,可见层,zh
+Visible Variable,可见变量,zh
+Viterbi Algorithm,维特比算法,zh
+Vocabulary,词表,zh
+Von Neumann Architecture,冯 · 诺伊曼架构,zh
+Voted Perceptron,投票感知器,zh
+Wake Sleep,醒眠,zh
+Warp,线程束,zh
+Wasserstein Distance,Wasserstein距离,zh
+Wasserstein GAN,Wasserstein生成对抗网络,zh
+Weak Classifier,弱分类器,zh
+Weak Duality,弱对偶性,zh
+Weak Learner,弱学习器,zh
+Weakly Learnable,弱可学习,zh
+Weakly Supervised Learning,弱监督学习,zh
+Weight,权重,zh
+Weight Decay,权重衰减,zh
+Weight Normalization,权重规范化,zh
+Weight Scaling Inference Rule,权重比例推断规则,zh
+Weight Sharing,权共享,zh
+Weight Space Symmetry,权重空间对称性,zh
+Weight Vector,权值向量,zh
+Weighted Distance,加权距离,zh
+Weighted Voting,加权投票,zh
+Whitening,白化,zh
+Wide Convolution,宽卷积,zh
+Width,宽度,zh
+Winner-Take-All,胜者通吃,zh
+With replacement,有放回,zh
+Within-Class Scatter Matrix,类内散度矩阵,zh
+Word Embedding,词嵌入,zh
+Word Sense Disambiguation,词义消歧,zh
+Word Vector,词向量,zh
+Word Vector Space Model,单词向量空间模型,zh
+Word-Document Matrix,单词-文本矩阵,zh
+Word-Topic Matrix,单词-话题矩阵,zh
+Workflow,工作流,zh
+Working Memory,工作记忆,zh
+Wrapper Method,包裹式方法,zh
+Z-Score Normalization,Z值规范化,zh
+Zero Mean,零均值,zh
+Zero Padding,零填充,zh
+Zero Tensor,零张量,zh
+Zero-Centered,零中心化的,zh
+Zero-Data Learning,零数据学习,zh
+Zero-Shot Learning,零试学习,zh
+Zipf's Law,齐普夫定律,zh
+ε-Greedy Method,ε-贪心法,zh
+﻿Statistics,统计,zh
+Agentic AI,智能体AI,zh
+Chain-of-Thought,思维链,zh
+Chain-of-Thought Prompting,思维链提示,zh
+Constitutional AI,宪法式AI,zh
+Context Window,上下文窗口,zh
+Diffusion Model,扩散模型,zh
+Direct Preference Optimization,直接偏好优化,zh
+Emergent Ability,涌现能力,zh
+Few-shot Learning,少样本学习,zh
+Flash Attention,闪存注意力,zh
+Foundation Model,基础模型,zh
+Grounding,接地,zh
+Guardrails,护栏,zh
+Hallucination,幻觉,zh
+Human Feedback,人类反馈,zh
+In-Context Learning,上下文学习,zh
+Instruction Tuning,指令微调,zh
+KV Cache,键值缓存,zh
+Key-Value Cache,键值缓存,zh
+Large Language Model,大语言模型,zh
+Long Context,长上下文,zh
+Low-Rank Adaptation,低秩自适应,zh
+LoRA,低秩自适应微调,zh
+Mixture of Experts,混合专家,zh
+MoE,混合专家模型,zh
+Multi-Agent System,多智能体系统,zh
+Multi-Modal,多模态,zh
+Multimodal Large Language Model,多模态大语言模型,zh
+MLLM,多模态大语言模型,zh
+Parameter-Efficient Fine-Tuning,参数高效微调,zh
+PEFT,参数高效微调,zh
+Prefix Tuning,前缀微调,zh
+Prompt Engineering,提示工程,zh
+Prompt Injection,提示注入,zh
+QLoRA,量化低秩自适应微调,zh
+Quantization,量化,zh
+RAG,检索增强生成,zh
+Reasoning,推理,zh
+Reinforcement Learning from Human Feedback,基于人类反馈的强化学习,zh
+RLHF,基于人类反馈的强化学习,zh
+Retrieval-Augmented Generation,检索增强生成,zh
+Rotary Position Embedding,旋转位置编码,zh
+RoPE,旋转位置编码,zh
+Scaling Law,缩放定律,zh
+Self-Attention,自注意力,zh
+Speculative Decoding,投机解码,zh
+Supervised Fine-Tuning,监督微调,zh
+SFT,监督微调,zh
+System Prompt,系统提示词,zh
+Test-Time Compute,测试时计算,zh
+Token,标记,zh
+Tokenizer,分词器,zh
+Tool Use,工具使用,zh
+Transformer,Transformer,zh
+Vision-Language Model,视觉语言模型,zh
+VLM,视觉语言模型,zh
+Zero-shot Learning,零样本学习,zh
+Alignment,对齐,zh
+Attention Mechanism,注意力机制,zh
+Autoregressive Model,自回归模型,zh
+Benchmark,基准测试,zh
+BLEU Score,BLEU分数,zh
+Causal Language Model,因果语言模型,zh
+Contrastive Learning,对比学习,zh
+Cross-Attention,交叉注意力,zh
+Decoder,解码器,zh
+Encoder,编码器,zh
+Encoder-Decoder,编码器-解码器,zh
+Externalization,外化,zh
+Fine-Tuning,微调,zh
+Gradient Checkpointing,梯度检查点,zh
+Grouped Query Attention,分组查询注意力,zh
+GQA,分组查询注意力,zh
+Harness,驾驭层,zh
+Inference,推理,zh
+Knowledge Distillation,知识蒸馏,zh
+Latent Space,潜空间,zh
+Layer Normalization,层归一化,zh
+Model Collapse,模型坍缩,zh
+Multi-Head Attention,多头注意力,zh
+MHA,多头注意力,zh
+Perplexity,困惑度,zh
+Position Encoding,位置编码,zh
+Pre-training,预训练,zh
+Reward Model,奖励模型,zh
+Safety,安全性,zh
+Sparse Attention,稀疏注意力,zh
+Tokenization,分词,zh
+Top-k Sampling,Top-k 采样,zh
+Top-p Sampling,Top-p 采样,zh
